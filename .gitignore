@@ -1,0 +1,11 @@
+# Ignore environment variables
+.env
+
+# Ignore embeddings and large files
+embeddings/
+videos/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store

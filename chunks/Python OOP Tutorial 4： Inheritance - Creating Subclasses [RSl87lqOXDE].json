@@ -1,0 +1,1658 @@
+[
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 0.0,
+        "end_time": 1.8,
+        "text": " Hey everybody, how's it going?"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1.8,
+        "end_time": 5.08,
+        "text": " In this video we'll be learning about Python class and heredons."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 5.08,
+        "end_time": 9.44,
+        "text": " Now just like it sounds, inheritance allows us to inherit attributes and methods from"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 9.44,
+        "end_time": 10.68,
+        "text": " a parent class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 10.68,
+        "end_time": 15.44,
+        "text": " Now this is useful because we can create subclasses and get all of the functionality of our parent"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 15.44,
+        "end_time": 20.6,
+        "text": " class and then we can overwrite or add completely new functionality without affecting the parent"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 20.6,
+        "end_time": 22.16,
+        "text": " class in any way."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 22.16,
+        "end_time": 26.28,
+        "text": " So let's go ahead and look at an example of this and we'll see why this is useful."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 26.28,
+        "end_time": 31.080000000000002,
+        "text": " So for our object-oriented video so far, we've been working with this employee class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 31.080000000000002,
+        "end_time": 35.52,
+        "text": " Now let's say that we wanted to get a little more specific here and create different types"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 35.52,
+        "end_time": 36.68,
+        "text": " of employees."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 36.68,
+        "end_time": 41.08,
+        "text": " So for example, let's say that we wanted to create developers and managers."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 41.08,
+        "end_time": 46.32,
+        "text": " Now these will be good candidates for subclasses because both developers and managers are going"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 46.32,
+        "end_time": 50.44,
+        "text": " to have names, email addresses and a salary."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 50.44,
+        "end_time": 53.92,
+        "text": " And those are all things that our employee class already has."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 53.92,
+        "end_time": 58.72,
+        "text": " So instead of copying all this code into our developer and manager subclasses, we can"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 58.72,
+        "end_time": 62.24,
+        "text": " just reuse that code by inheriting from employee."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 62.24,
+        "end_time": 66.44,
+        "text": " So let's go ahead and create these developer and manager subclasses."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 66.44,
+        "end_time": 71.64,
+        "text": " And it's just as easy as creating a new class just like we did up here with employee,"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 71.64,
+        "end_time": 76.08,
+        "text": " but we're going to call this new class developer."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 76.08,
+        "end_time": 80.68,
+        "text": " And after the name of class, we can put these parentheses here and specify what classes"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 80.68,
+        "end_time": 82.48,
+        "text": " that we want to inherit from."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 82.48,
+        "end_time": 87.36,
+        "text": " So in this case, we want to inherit from the employee class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 87.36,
+        "end_time": 90.80000000000001,
+        "text": " Now I'm just going to put in this past statement here for now because I want to show you that"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 90.80000000000001,
+        "end_time": 96.04,
+        "text": " by simply inheriting from that employee class that we inherited all of its functionality."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 96.04,
+        "end_time": 101.28,
+        "text": " So right now, even without any code of its own, the developer class will have all of the attributes"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 101.28,
+        "end_time": 104.08000000000001,
+        "text": " and methods of our employee class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 104.08000000000001,
+        "end_time": 109.28,
+        "text": " So right now, down here I have two instances of our employee class and then I'm printing"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 109.28,
+        "end_time": 111.12,
+        "text": " out both of their emails."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 111.12,
+        "end_time": 116.2,
+        "text": " So if I save this and run it, you can see that when we create two new employees and print"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 116.2,
+        "end_time": 119.08,
+        "text": " out their emails that we get this result."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 119.08,
+        "end_time": 124.2,
+        "text": " So now instead of creating two new employees, I'm now going to create two new developers"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 124.2,
+        "end_time": 127.12,
+        "text": " and pass in all of the same information."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 127.12,
+        "end_time": 131.84,
+        "text": " So now if I rerun this and print out those emails, you can see that those two developers"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 131.84,
+        "end_time": 137.16,
+        "text": " were created successfully and that we can access the attributes that were actually set"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 137.16,
+        "end_time": 139.44,
+        "text": " in our parent employee class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 139.44,
+        "end_time": 144.76,
+        "text": " So what happened here is that when we instantiated our developers, it first looked in our developer"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 144.76,
+        "end_time": 150.04,
+        "text": " class for our init method and it's not going to find it within our developer class because"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 150.04,
+        "end_time": 151.44,
+        "text": " it's currently empty."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 151.44,
+        "end_time": 155.88,
+        "text": " So what Python is going to do then is walk up this chain of inheritance until it finds"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 155.88,
+        "end_time": 157.24,
+        "text": " what it's looking for."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 157.24,
+        "end_time": 160.36,
+        "text": " Now this chain is called the method resolution order."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 160.36,
+        "end_time": 164.36,
+        "text": " Now I want to show you this really useful function here that makes these things a lot easier"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 164.36,
+        "end_time": 167.36,
+        "text": " to visualize and that is the help function."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 167.36,
+        "end_time": 172.76000000000002,
+        "text": " So first I'm going to copy out these two lines here and then I'm just going to print"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 172.76000000000002,
+        "end_time": 179.12,
+        "text": " out this help function and I'm going to pass in the developer class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 179.12,
+        "end_time": 185.28000000000003,
+        "text": " So if I go ahead and run that and I'm going to make this a little bit bigger here, now"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 185.28000000000003,
+        "end_time": 188.84,
+        "text": " you can see that when we run help on that developer class, that we get all kinds of good"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 188.84,
+        "end_time": 190.12,
+        "text": " information here."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 190.12,
+        "end_time": 194.20000000000002,
+        "text": " So that method resolution order that I mentioned is one of the first things that gets printed"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 194.20000000000002,
+        "end_time": 195.20000000000002,
+        "text": " out."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 195.2,
+        "end_time": 200.44,
+        "text": " Basically, these are the places that Python searches for attributes and methods."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 200.44,
+        "end_time": 206.92,
+        "text": " So when we created our two new developers here, it first looked in our developer class for"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 206.92,
+        "end_time": 212.56,
+        "text": " the init method and when it didn't find it there, then it went up to the employee class"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 212.56,
+        "end_time": 213.64,
+        "text": " and it found it there."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 213.64,
+        "end_time": 215.48,
+        "text": " So that's where it was executed."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 215.48,
+        "end_time": 219.28,
+        "text": " Now if it hadn't found it in our employee class, then the last place that it would have"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 219.28,
+        "end_time": 225.72,
+        "text": " looked is this object class and every class in Python inherits from this base object."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 225.72,
+        "end_time": 230.36,
+        "text": " Now if we look at this output further, then it actually shows the methods that were inherited"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 230.36,
+        "end_time": 231.64,
+        "text": " from employee."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 231.64,
+        "end_time": 236.44,
+        "text": " So you can see here that we have the init method and we also have our apply raise method"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 236.44,
+        "end_time": 238.04,
+        "text": " and our full name method."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 238.04,
+        "end_time": 243.0,
+        "text": " And if I keep scrolling down here, then you can also see that we have our data and other"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 243.0,
+        "end_time": 248.6,
+        "text": " attributes and you can see that the class attribute raise amount was also inherited from"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 248.64,
+        "end_time": 250.0,
+        "text": " the employee class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 250.0,
+        "end_time": 255.12,
+        "text": " So we got all of this code for free just by inheriting from that employee class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 255.12,
+        "end_time": 260.88,
+        "text": " Okay, so now I'm going to go ahead and make this smaller again and I'm going to take out"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 260.88,
+        "end_time": 262.88,
+        "text": " that printed help statement."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 262.88,
+        "end_time": 266.48,
+        "text": " Okay, so now let's say that we want to customize our subclass a little bit."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 266.48,
+        "end_time": 271.08,
+        "text": " Now I'm going to make a very simple one line change in here and I'm just going to change"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 271.08,
+        "end_time": 272.92,
+        "text": " the raise amount."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 272.92,
+        "end_time": 280.3,
+        "text": " But first, let's go ahead and see what happens when we an apply a raise on our current"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 280.3,
+        "end_time": 281.3,
+        "text": " developer."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 281.3,
+        "end_time": 286.48,
+        "text": " So I'm going to print out this should actually be pay and this should be pay."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 286.48,
+        "end_time": 293.04,
+        "text": " Now I'm going to print out our current developers pay here, which should be 50,000."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 293.04,
+        "end_time": 299.48,
+        "text": " Then I'm going to apply a raise and it should find our employees raise amount of 4%."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 299.48,
+        "end_time": 303.8,
+        "text": " Then I'm going to reprint out that developers pay again."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 303.8,
+        "end_time": 309.16,
+        "text": " So if I save that and run it, you can see that it printed out 50,000 applied the raise"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 309.16,
+        "end_time": 312.20000000000005,
+        "text": " and then printed out 4% higher."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 312.20000000000005,
+        "end_time": 316.8,
+        "text": " But let's say that we wanted our developers to have a raise amount of 10%."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 316.8,
+        "end_time": 322.68,
+        "text": " Now to change that, it's just as easy as coming into our developer class here and just"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 322.68,
+        "end_time": 326.16,
+        "text": " changing the raise amount to 10%."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 326.16,
+        "end_time": 331.36,
+        "text": " So now if I go ahead and rerun this, you can see that it used our developer classes raise"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 331.36,
+        "end_time": 334.84000000000003,
+        "text": " amount instead of our employee classes raise amount."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 334.84000000000003,
+        "end_time": 341.28000000000003,
+        "text": " Now if I was to change this instance back to an employee instead of a developer and then"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 341.28000000000003,
+        "end_time": 346.56,
+        "text": " rerun this, then you can see that now it's back to that employee 4% amount."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 346.56,
+        "end_time": 352.08000000000004,
+        "text": " So the thing to take away here is that by changing the raise amount in our subclass,"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 352.08000000000004,
+        "end_time": 355.64000000000004,
+        "text": " it didn't have any effect on any of our employee instances."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 355.64,
+        "end_time": 358.56,
+        "text": " So they still have that raise amount of 4%."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 358.56,
+        "end_time": 363.47999999999996,
+        "text": " So we can make these changes to our subclasses without worrying about breaking anything"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 363.47999999999996,
+        "end_time": 364.71999999999997,
+        "text": " in the parent class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 364.71999999999997,
+        "end_time": 369.52,
+        "text": " Okay, so now I'm going to go ahead and change this back to a developer and we'll make"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 369.52,
+        "end_time": 372.59999999999997,
+        "text": " a few more complicated changes."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 372.59999999999997,
+        "end_time": 378.24,
+        "text": " So sometimes we want to initiate our subclasses with more information than our parent class can"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 378.24,
+        "end_time": 379.24,
+        "text": " handle."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 379.24,
+        "end_time": 380.56,
+        "text": " So what do I mean by that?"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 380.56,
+        "end_time": 385.32,
+        "text": " So let's say that when we created our developers here, that we wanted to also pass in their"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 385.32,
+        "end_time": 392.09999999999997,
+        "text": " main programming language as an attribute, but currently our employee class only accepts"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 392.09999999999997,
+        "end_time": 394.8,
+        "text": " first name, last name, and pay."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 394.8,
+        "end_time": 399.8,
+        "text": " So if we also wanted to pass in a programming language there, then to get around this,"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 399.8,
+        "end_time": 404.28,
+        "text": " we're going to have to give the developer class its own a knit method."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 404.28,
+        "end_time": 408.32,
+        "text": " So what I'm going to do is I'm just going to go up here to our employee class and grab"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 408.32,
+        "end_time": 412.96,
+        "text": " that a knit method and I'm going to paste it here within the developer class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 412.96,
+        "end_time": 418.32,
+        "text": " Now along with the first name, last name, and pay, I'm also going to add in an argument"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 418.32,
+        "end_time": 421.44,
+        "text": " here for the programming language."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 421.44,
+        "end_time": 427.15999999999997,
+        "text": " Now what you might be tempted to do here is just go up and copy all of this code from"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 427.15999999999997,
+        "end_time": 433.12,
+        "text": " our employees classes and knit method and paste it into our developer classes and knit"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 433.12,
+        "end_time": 434.12,
+        "text": " method."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 434.12,
+        "end_time": 438.4,
+        "text": " But we don't want to do that because we want to keep our code dry and not repeat this"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 438.44,
+        "end_time": 444.12,
+        "text": " logic in multiple places because we want it to be as maintainable as possible."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 444.12,
+        "end_time": 449.71999999999997,
+        "text": " So instead of copying and pasting that, what we're instead going to do is just let our"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 449.71999999999997,
+        "end_time": 456.03999999999996,
+        "text": " employees a knit method handle the first name, last name, and pay, and then we'll let"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 456.03999999999996,
+        "end_time": 458.84,
+        "text": " the developer set the programming language."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 458.84,
+        "end_time": 464.0,
+        "text": " So in order to let that employee handle the first name, last name, and pay, what we can"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 464.04,
+        "end_time": 473.96,
+        "text": " do here is just do super dot and knit and then we can pass in the first, last, and pay."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 473.96,
+        "end_time": 481.6,
+        "text": " So again, super dot a knit is going to pass first, last, and pay to our employees a knit"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 481.6,
+        "end_time": 486.28,
+        "text": " method and let that class handle those arguments."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 486.28,
+        "end_time": 490.2,
+        "text": " Now there's multiple ways of doing this logic here."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 490.2,
+        "end_time": 497.2,
+        "text": " You may have seen some people do employee dot a knit and instead of passing in first,"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 497.2,
+        "end_time": 503.2,
+        "text": " last, and pay, they'll type in self and then first, last, and pay."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 503.2,
+        "end_time": 508.12,
+        "text": " Now both of these ways of calling the parents and knit method will work, but I tend to"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 508.12,
+        "end_time": 513.92,
+        "text": " use super because with sing one herds like we are using here, it's a little bit more"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 513.92,
+        "end_time": 518.52,
+        "text": " maintainable, but it's really necessary once you start using multiple inheritance."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 518.68,
+        "end_time": 522.4399999999999,
+        "text": " And we're going to go over that in a future video, but to keep things simple, I usually"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 522.4399999999999,
+        "end_time": 525.12,
+        "text": " just like to always stick with super."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 525.12,
+        "end_time": 529.48,
+        "text": " So now that we're letting our employee classes a knit method handle the first, last, and"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 529.48,
+        "end_time": 536.52,
+        "text": " pay, now we can handle the programming language argument just like we would in any other class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 536.52,
+        "end_time": 543.0,
+        "text": " So I can just say self dot programming language equals the programming language that we passed"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 543.0,
+        "end_time": 544.0,
+        "text": " in here."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 544.0,
+        "end_time": 546.96,
+        "text": " Okay, and that should be all we need for our knit method."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 546.96,
+        "end_time": 551.8000000000001,
+        "text": " So now when we instantiate our developers down here, it's also going to be expecting a"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 551.8000000000001,
+        "end_time": 554.24,
+        "text": " programming language to be passed in."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 554.24,
+        "end_time": 558.88,
+        "text": " So I'm just going to go ahead and pass in Python for our first developer and I'll pass"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 558.88,
+        "end_time": 561.76,
+        "text": " in Java for our second developer."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 561.76,
+        "end_time": 567.36,
+        "text": " So now to make sure that this worked, I'm going to comment out those lines there and I'm"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 567.36,
+        "end_time": 571.9200000000001,
+        "text": " going to print out the first developers email and I'm also going to print out the first"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 571.9200000000001,
+        "end_time": 573.6800000000001,
+        "text": " developers programming language."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 573.76,
+        "end_time": 578.52,
+        "text": " Okay, so if I run that, then you can see that both of those were set correctly."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 578.52,
+        "end_time": 585.04,
+        "text": " So we got the email set by it when we passed in all of our arguments here, it came up"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 585.04,
+        "end_time": 591.4799999999999,
+        "text": " here and it ran our employees and knit method and set all of those within there."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 591.4799999999999,
+        "end_time": 597.4799999999999,
+        "text": " And then it also set our programming language within our developers and it method there."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 597.4799999999999,
+        "end_time": 601.92,
+        "text": " So you can see why this subclassing is useful because we were able to customize just a"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 601.92,
+        "end_time": 607.92,
+        "text": " little bit of code and we got all of this code from our employee class for free just"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 607.92,
+        "end_time": 610.4399999999999,
+        "text": " by adding in that one little line there."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 610.4399999999999,
+        "end_time": 613.88,
+        "text": " Okay, so just so we can get a really good understanding of this, let's go through the"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 613.88,
+        "end_time": 618.7199999999999,
+        "text": " process of creating another subclass called manager and I'll go through all these steps"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 618.7199999999999,
+        "end_time": 621.7199999999999,
+        "text": " again, but I'll go a little bit faster this time."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 621.7199999999999,
+        "end_time": 627.8,
+        "text": " Okay, so right here below our developer, I'm going to create another class and I'm going"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 627.8,
+        "end_time": 633.4399999999999,
+        "text": " to call this class manager and this is also going to inherit from employee."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 633.4399999999999,
+        "end_time": 638.64,
+        "text": " Now when I create a new manager, I'm going to give the option of passing in a list of"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 638.64,
+        "end_time": 641.28,
+        "text": " employees that this manager supervises."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 641.28,
+        "end_time": 646.88,
+        "text": " So we're going to need to add an knit method for our manager and instead of typing all"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 646.88,
+        "end_time": 652.0,
+        "text": " this in, I'm just going to grab this a knit method here from our developer and paste this"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 652.0,
+        "end_time": 653.0,
+        "text": " in here."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 653.0,
+        "end_time": 657.12,
+        "text": " Okay, but this is going to be a little bit different instead of a programming language"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 657.2,
+        "end_time": 658.32,
+        "text": " for our manager."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 658.32,
+        "end_time": 665.2,
+        "text": " I'm going to let them pass in a list of employees and I'm going to set the default to none and"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 665.2,
+        "end_time": 672.8,
+        "text": " then instead of setting this programming language here, I'm going to say if employees is none"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 672.8,
+        "end_time": 685.76,
+        "text": " self.employees is equal to an empty list and then else self.employees equals employees."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 685.76,
+        "end_time": 690.0,
+        "text": " Now you might be wondering why I didn't just pass in an empty list as default argument"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 690.0,
+        "end_time": 695.88,
+        "text": " here instead of none, but you never want to pass mutable data types like a list or a dictionary"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 695.88,
+        "end_time": 697.68,
+        "text": " as default arguments."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 697.68,
+        "end_time": 702.3199999999999,
+        "text": " And that's a topic for another video and I plan on doing one on that soon, but for now"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 702.3199999999999,
+        "end_time": 707.6,
+        "text": " we'll just go ahead and set our employees to an empty list if the argument is not provided"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 707.6,
+        "end_time": 710.72,
+        "text": " and set them equal to that employees list if it is."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 710.72,
+        "end_time": 714.64,
+        "text": " Okay, so now let's add in a few methods here."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 714.64,
+        "end_time": 720.24,
+        "text": " So I'm going to give the option to add and remove from our list of employees that our"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 720.24,
+        "end_time": 728.4,
+        "text": " manager supervises and to do this, I'll add in a method called add employee and add employee"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 728.4,
+        "end_time": 735.48,
+        "text": " will take self just like all of our instance methods do and employee."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 735.48,
+        "end_time": 745.0,
+        "text": " And I'll just say if the employee is not in self.employees, then I will just append"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 745.0,
+        "end_time": 747.44,
+        "text": " that employee to our list."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 747.44,
+        "end_time": 751.12,
+        "text": " So self.employees.append that employee."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 751.12,
+        "end_time": 755.64,
+        "text": " And now I'm also going to create another method here to remove employees from this list and"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 755.64,
+        "end_time": 756.64,
+        "text": " it's going to be similar."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 756.64,
+        "end_time": 761.9200000000001,
+        "text": " So I'm just going to go ahead and copy that, but this is going to be removed and we'll"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 761.92,
+        "end_time": 769.0,
+        "text": " say if the employee is in our list of employees, then remove that employee."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 769.0,
+        "end_time": 774.7199999999999,
+        "text": " Okay, and lastly, I'm going to add a method that will print out all of the employees that"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 774.7199999999999,
+        "end_time": 776.64,
+        "text": " this manager supervises."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 776.64,
+        "end_time": 783.92,
+        "text": " So I'm going to call this method print employees and this isn't going to take any more arguments"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 783.92,
+        "end_time": 785.8,
+        "text": " than just self."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 785.8,
+        "end_time": 791.7199999999999,
+        "text": " And I'll say for employee in self.employees."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 791.7199999999999,
+        "end_time": 794.7199999999999,
+        "text": " And then I will just print out that employee."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 794.7199999999999,
+        "end_time": 798.92,
+        "text": " And before the employee, I'll go ahead and put an arrow here just so it sticks out a little"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 798.92,
+        "end_time": 800.3199999999999,
+        "text": " bit further."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 800.3199999999999,
+        "end_time": 804.68,
+        "text": " And instead of just printing the employee, I'll actually print out the employee full name."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 804.68,
+        "end_time": 808.36,
+        "text": " Okay, so I think that we are finished with our manager class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 808.36,
+        "end_time": 813.92,
+        "text": " So we have our own init method here, which it'll accept a first name, last name, pay,"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 813.92,
+        "end_time": 817.92,
+        "text": " and also a list of employees that this manager supervises."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 817.92,
+        "end_time": 823.52,
+        "text": " And then we have the ability to add employees that list, remove employees from that list,"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 823.52,
+        "end_time": 826.24,
+        "text": " and to print out all the employees from that list."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 826.24,
+        "end_time": 828.24,
+        "text": " So now let's see if this works."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 828.24,
+        "end_time": 832.48,
+        "text": " So I'm just going to comment out these lines here."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 832.48,
+        "end_time": 837.52,
+        "text": " And now I'm going to create a new manager and I'll call this manager one."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 837.52,
+        "end_time": 840.6,
+        "text": " So now I want this to be a manager."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 840.6,
+        "end_time": 843.64,
+        "text": " And for the first name, I'll do sue for the last name."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 843.64,
+        "end_time": 845.0,
+        "text": " I'll do Smith."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 845.0,
+        "end_time": 848.56,
+        "text": " We'll say that the pay is 90,000."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 848.56,
+        "end_time": 853.1999999999999,
+        "text": " And let's say that she supervises this first developer here."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 853.1999999999999,
+        "end_time": 858.76,
+        "text": " So now let's make sure that this manager was just actually created and that we have all"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 858.76,
+        "end_time": 863.36,
+        "text": " of the attributes and methods available that it would have inherited from that employee"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 863.36,
+        "end_time": 864.36,
+        "text": " class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 864.36,
+        "end_time": 869.28,
+        "text": " Let's go ahead and print out this manager's email address."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 869.28,
+        "end_time": 873.52,
+        "text": " So now if I go ahead and print this out, you can see that the email address was set"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 873.52,
+        "end_time": 874.76,
+        "text": " correctly."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 874.76,
+        "end_time": 879.04,
+        "text": " But now we also added in all of this extra functionality."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 879.04,
+        "end_time": 885.52,
+        "text": " So let's see if we can print out all the employees that this manager supervises."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 885.52,
+        "end_time": 890.16,
+        "text": " So I'll do manager.print employees."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 890.16,
+        "end_time": 894.48,
+        "text": " And if I go ahead and run that, then you can see that it prints out the full name of"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 894.48,
+        "end_time": 898.4,
+        "text": " the one employee that they currently supervise."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 898.4,
+        "end_time": 902.04,
+        "text": " And I can add to that list of employees."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 902.04,
+        "end_time": 906.6,
+        "text": " So here I'll just say manager one dot add employee."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 906.6,
+        "end_time": 912.28,
+        "text": " And I'll pass in this second developer here before we print out that list of employees."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 912.28,
+        "end_time": 916.8399999999999,
+        "text": " Now if I print that out, you can see that now they are supervising two employees."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 916.8399999999999,
+        "end_time": 919.8,
+        "text": " And we also have the ability to remove employees."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 919.8,
+        "end_time": 926.88,
+        "text": " So I will remove our first employee here from their list of people who they supervise."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 926.88,
+        "end_time": 930.76,
+        "text": " So now if I save that and run it, you can see that that first developer was removed from"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 930.76,
+        "end_time": 931.76,
+        "text": " that list."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 931.76,
+        "end_time": 935.88,
+        "text": " And they only have the second developer in that list."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 935.88,
+        "end_time": 940.4399999999999,
+        "text": " So just like with our developer class, you can see how useful this actually is because"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 940.4399999999999,
+        "end_time": 945.28,
+        "text": " all of the code in here is specific to what we want for a manager."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 945.28,
+        "end_time": 949.0,
+        "text": " And in our developer class, it's specific to what we want for a developer."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 949.0,
+        "end_time": 952.48,
+        "text": " And we're inheriting all of this common code from employee."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 952.48,
+        "end_time": 957.32,
+        "text": " So we really get to reuse our code nicely here if we use subclassing correctly."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 957.32,
+        "end_time": 962.32,
+        "text": " Okay, so now I'm just going to go ahead and remove all of this code here."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 962.32,
+        "end_time": 966.08,
+        "text": " Now I know that this video is getting a little long, but I want to show you a couple more"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 966.08,
+        "end_time": 967.4,
+        "text": " quick things here."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 967.4,
+        "end_time": 973.12,
+        "text": " So Python has these two built in functions called is instance and is subclass."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 973.12,
+        "end_time": 978.72,
+        "text": " So is instance will tell us if an object is an instance of a class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 978.72,
+        "end_time": 987.88,
+        "text": " So for example, if I need to print this out, I can print out whether manager one is an"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 987.88,
+        "end_time": 990.4,
+        "text": " instance of manager."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 990.4,
+        "end_time": 994.12,
+        "text": " And if I print that out, you can see that it prints true."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 994.12,
+        "end_time": 999.0400000000001,
+        "text": " Now if I was to check whether the manager is an instance of an employee, then you can"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 999.0400000000001,
+        "end_time": 1001.44,
+        "text": " see that that is also true."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1001.44,
+        "end_time": 1008.64,
+        "text": " But if I check if manager one is an instance of a developer, then that returns false."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1008.64,
+        "end_time": 1013.3199999999999,
+        "text": " Because even though developer and manager both inherit from employee, they aren't part"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1013.3199999999999,
+        "end_time": 1015.16,
+        "text": " of each other's inheritance."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1015.16,
+        "end_time": 1021.68,
+        "text": " So along those same lines, we have this is subclass function and is subclass will tell us if"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1021.68,
+        "end_time": 1024.76,
+        "text": " a class is a subclass of another."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1024.76,
+        "end_time": 1031.92,
+        "text": " So for example, I could do is developer a subclass of employee."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1031.92,
+        "end_time": 1035.12,
+        "text": " And if I run that, you can see that it returns true."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1035.12,
+        "end_time": 1039.0,
+        "text": " And if I do is manager a subclass of employee."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1039.0,
+        "end_time": 1042.32,
+        "text": " If I run that, you can see that that returns true also."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1042.32,
+        "end_time": 1049.52,
+        "text": " But if I say is manager a subclass of developer, then that will return false."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1049.52,
+        "end_time": 1055.8,
+        "text": " So those built in is instance and is subclass functions may come in use when you're experimenting"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1055.8,
+        "end_time": 1057.6799999999998,
+        "text": " with inheritance on your own."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1057.6799999999998,
+        "end_time": 1059.52,
+        "text": " Okay, so very last thing."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1059.52,
+        "end_time": 1063.9599999999998,
+        "text": " I always like to show you all practical real-world examples of this stuff whenever I can."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1063.96,
+        "end_time": 1069.08,
+        "text": " And one of the easier examples I found of subclassing was within the exceptions module"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1069.08,
+        "end_time": 1071.44,
+        "text": " of this Python whiskey library."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1071.44,
+        "end_time": 1075.44,
+        "text": " So this is a really popular library and used in a lot of different projects."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1075.44,
+        "end_time": 1081.2,
+        "text": " So if we look here, we can see that this HTTP exception class inherits from this base"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1081.2,
+        "end_time": 1082.64,
+        "text": " exception."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1082.64,
+        "end_time": 1090.88,
+        "text": " And they say here that this HTTP HTTP exception is the base class for all HTTP exceptions."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1090.88,
+        "end_time": 1097.1200000000001,
+        "text": " Now if we scroll down here, you can see that this has a lot of code in this class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1097.1200000000001,
+        "end_time": 1102.48,
+        "text": " But once we get far enough along, we can see that we have some other classes here that"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1102.48,
+        "end_time": 1106.3400000000001,
+        "text": " inherit from that base HTTP exception class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1106.3400000000001,
+        "end_time": 1112.0400000000002,
+        "text": " So here we have this bad request that inherits from HTTP exception."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1112.0400000000002,
+        "end_time": 1116.44,
+        "text": " And since it inherits from that base class, it gets all of that code that we just saw"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1116.44,
+        "end_time": 1117.7600000000002,
+        "text": " for free."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1117.76,
+        "end_time": 1124.28,
+        "text": " And now it can just simply modify this return code and a description without needing to rewrite"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1124.28,
+        "end_time": 1126.52,
+        "text": " all of that code from the parent class."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1126.52,
+        "end_time": 1131.04,
+        "text": " So you can see how using inheritance like this would be extremely useful as your projects"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1131.04,
+        "end_time": 1134.8,
+        "text": " grow in size and makes everything much easier to maintain."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1134.8,
+        "end_time": 1137.92,
+        "text": " Okay, so I think that is going to do it for this video."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1137.92,
+        "end_time": 1142.96,
+        "text": " In the next video, we will go over special and magic methods and how to use those within"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1142.96,
+        "end_time": 1143.96,
+        "text": " classes."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1143.96,
+        "end_time": 1147.2,
+        "text": " But if you do have any questions about what we covered in this video, then feel free to"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1147.2,
+        "end_time": 1150.04,
+        "text": " ask in the comment section below and I'll do my best to answer those."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1150.04,
+        "end_time": 1153.32,
+        "text": " Now, if you enjoy these tutorials and would like to support them, then there are several"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1153.32,
+        "end_time": 1154.32,
+        "text": " ways you can do that."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1154.32,
+        "end_time": 1157.6000000000001,
+        "text": " The easiest way is to simply like the video and give it a thumbs up."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1157.6000000000001,
+        "end_time": 1160.6000000000001,
+        "text": " And also, it's a huge help to share these videos with anyone who you think would find"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1160.6000000000001,
+        "end_time": 1161.6000000000001,
+        "text": " them useful."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1161.6000000000001,
+        "end_time": 1164.68,
+        "text": " And if you have the means, you can contribute through Patreon and there's a link to that"
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1164.68,
+        "end_time": 1166.92,
+        "text": " page in the description section below."
+    },
+    {
+        "video_id": "Python OOP Tutorial 4\uff1a Inheritance - Creating Subclasses [RSl87lqOXDE]",
+        "start_time": 1166.92,
+        "end_time": 1169.32,
+        "text": " Be sure to subscribe for future videos and thank you all for watching."
+    }
+]

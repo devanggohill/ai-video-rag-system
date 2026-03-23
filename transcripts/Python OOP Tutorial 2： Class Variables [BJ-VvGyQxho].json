@@ -1,0 +1,947 @@
+[
+    {
+        "start_time": 0.0,
+        "end_time": 2.0,
+        "text": " Hey there, how's it going everybody?"
+    },
+    {
+        "start_time": 2.0,
+        "end_time": 4.88,
+        "text": " In the last video, we learned how to create a simple class"
+    },
+    {
+        "start_time": 4.88,
+        "end_time": 7.44,
+        "text": " and how to create instances of that class."
+    },
+    {
+        "start_time": 7.44,
+        "end_time": 9.6,
+        "text": " We learned a lot about instance variables, which"
+    },
+    {
+        "start_time": 9.6,
+        "end_time": 12.96,
+        "text": " are used for data that is unique to each instance."
+    },
+    {
+        "start_time": 12.96,
+        "end_time": 15.120000000000001,
+        "text": " So instance variables are these here"
+    },
+    {
+        "start_time": 15.120000000000001,
+        "end_time": 18.88,
+        "text": " that are set using the self argument that we saw before."
+    },
+    {
+        "start_time": 18.88,
+        "end_time": 22.04,
+        "text": " So for example, in the employee class that we created,"
+    },
+    {
+        "start_time": 22.04,
+        "end_time": 26.64,
+        "text": " we set the names, the email, and the pay in our init method."
+    },
+    {
+        "start_time": 26.64,
+        "end_time": 29.52,
+        "text": " And those are set for each instance of the employee"
+    },
+    {
+        "start_time": 29.52,
+        "end_time": 30.64,
+        "text": " that we create."
+    },
+    {
+        "start_time": 30.64,
+        "end_time": 33.4,
+        "text": " And I briefly mentioned class variables in the last video,"
+    },
+    {
+        "start_time": 33.4,
+        "end_time": 34.96,
+        "text": " but we didn't go into detail."
+    },
+    {
+        "start_time": 34.96,
+        "end_time": 37.32,
+        "text": " And that's what we're going to learn about in this video."
+    },
+    {
+        "start_time": 37.32,
+        "end_time": 40.2,
+        "text": " So class variables are variables that are shared"
+    },
+    {
+        "start_time": 40.2,
+        "end_time": 42.4,
+        "text": " among all instances of a class."
+    },
+    {
+        "start_time": 42.4,
+        "end_time": 45.84,
+        "text": " So while instance variables can be unique for each instance"
+    },
+    {
+        "start_time": 45.84,
+        "end_time": 49.120000000000005,
+        "text": " like our names and email and pay, class variables"
+    },
+    {
+        "start_time": 49.120000000000005,
+        "end_time": 51.480000000000004,
+        "text": " should be the same for each instance."
+    },
+    {
+        "start_time": 51.480000000000004,
+        "end_time": 53.64,
+        "text": " So if you look here at our employee class,"
+    },
+    {
+        "start_time": 53.64,
+        "end_time": 57.760000000000005,
+        "text": " what kind of data would we want to be shared among all employees?"
+    },
+    {
+        "start_time": 57.76,
+        "end_time": 59.68,
+        "text": " Well, there's a lot of different ideas"
+    },
+    {
+        "start_time": 59.68,
+        "end_time": 61.36,
+        "text": " that we could probably come up with."
+    },
+    {
+        "start_time": 61.36,
+        "end_time": 63.8,
+        "text": " But for this example, let's say that our company"
+    },
+    {
+        "start_time": 63.8,
+        "end_time": 66.12,
+        "text": " gives annual raises every year."
+    },
+    {
+        "start_time": 66.12,
+        "end_time": 68.44,
+        "text": " Now, the amount can change from year to year,"
+    },
+    {
+        "start_time": 68.44,
+        "end_time": 70.08,
+        "text": " but whatever that amount is, it's going"
+    },
+    {
+        "start_time": 70.08,
+        "end_time": 71.92,
+        "text": " to be the same for all employees."
+    },
+    {
+        "start_time": 71.92,
+        "end_time": 75.08,
+        "text": " So that would be a good candidate for a class variable."
+    },
+    {
+        "start_time": 75.08,
+        "end_time": 77.52,
+        "text": " Now, before we actually create that class variable,"
+    },
+    {
+        "start_time": 77.52,
+        "end_time": 81.03999999999999,
+        "text": " let's first hard code this in and see why the class variables"
+    },
+    {
+        "start_time": 81.03999999999999,
+        "end_time": 82.64,
+        "text": " would be a better use case."
+    },
+    {
+        "start_time": 82.64,
+        "end_time": 86.92,
+        "text": " So I'm going to create a method down here called apply raise."
+    },
+    {
+        "start_time": 86.92,
+        "end_time": 89.32000000000001,
+        "text": " And remember, our methods automatically"
+    },
+    {
+        "start_time": 89.32000000000001,
+        "end_time": 92.96000000000001,
+        "text": " take in the instance, which we are going to call self."
+    },
+    {
+        "start_time": 92.96000000000001,
+        "end_time": 98.44,
+        "text": " Now, within this apply raise, I'm going to do a self dot pay."
+    },
+    {
+        "start_time": 98.44,
+        "end_time": 100.88,
+        "text": " And I'm going to set this equal to an integer"
+    },
+    {
+        "start_time": 100.88,
+        "end_time": 103.28,
+        "text": " so that we have a whole number."
+    },
+    {
+        "start_time": 103.28,
+        "end_time": 107.8,
+        "text": " And I'm going to do self dot pay times one point."
+    },
+    {
+        "start_time": 107.8,
+        "end_time": 109.64,
+        "text": " Let's just make this 4%."
+    },
+    {
+        "start_time": 109.64,
+        "end_time": 112.92,
+        "text": " So now if I was to test this down here on an instance,"
+    },
+    {
+        "start_time": 112.92,
+        "end_time": 117.32000000000001,
+        "text": " then I can print out the employee1.pay."
+    },
+    {
+        "start_time": 117.32000000000001,
+        "end_time": 120.92,
+        "text": " And let me go ahead and copy this twice."
+    },
+    {
+        "start_time": 120.92,
+        "end_time": 126.68,
+        "text": " And between here, I'm going to do an employee1.apply raise."
+    },
+    {
+        "start_time": 126.68,
+        "end_time": 129.72,
+        "text": " Now, if I go ahead and run this, and I actually"
+    },
+    {
+        "start_time": 129.72,
+        "end_time": 131.68,
+        "text": " forgot to put in the parentheses there."
+    },
+    {
+        "start_time": 131.68,
+        "end_time": 135.48,
+        "text": " So now if I go ahead and run this, you can see that I printed"
+    },
+    {
+        "start_time": 135.48,
+        "end_time": 138.36,
+        "text": " out the pay, then we applied the raise,"
+    },
+    {
+        "start_time": 138.36,
+        "end_time": 141.08,
+        "text": " and it added 4% onto our pay."
+    },
+    {
+        "start_time": 141.08,
+        "end_time": 143.84,
+        "text": " So we can see that it worked, but there are a couple of things"
+    },
+    {
+        "start_time": 143.84,
+        "end_time": 144.72,
+        "text": " wrong here."
+    },
+    {
+        "start_time": 144.72,
+        "end_time": 146.64000000000001,
+        "text": " So first, it would be nice if we could"
+    },
+    {
+        "start_time": 146.64000000000001,
+        "end_time": 154.04000000000002,
+        "text": " access the raise amount by doing something like employee1.raise"
+    },
+    {
+        "start_time": 154.04000000000002,
+        "end_time": 155.36,
+        "text": " amount."
+    },
+    {
+        "start_time": 155.36,
+        "end_time": 158.04000000000002,
+        "text": " Or since it would apply to the entire class,"
+    },
+    {
+        "start_time": 158.04000000000002,
+        "end_time": 163.4,
+        "text": " we should also be able to get the raise amount by doing employee.raise"
+    },
+    {
+        "start_time": 163.4,
+        "end_time": 164.24,
+        "text": " amount."
+    },
+    {
+        "start_time": 164.24,
+        "end_time": 167.28,
+        "text": " Now that raise amount attribute doesn't currently exist."
+    },
+    {
+        "start_time": 167.28,
+        "end_time": 170.32000000000002,
+        "text": " So we can't see that it is 4%."
+    },
+    {
+        "start_time": 170.32,
+        "end_time": 175.44,
+        "text": " And also, what if I wanted to easily update that 4% amount?"
+    },
+    {
+        "start_time": 175.44,
+        "end_time": 179.07999999999998,
+        "text": " So right now, it's kind of hidden within this method."
+    },
+    {
+        "start_time": 179.07999999999998,
+        "end_time": 182.0,
+        "text": " And for all I know, it could be in multiple places"
+    },
+    {
+        "start_time": 182.0,
+        "end_time": 183.56,
+        "text": " throughout our code."
+    },
+    {
+        "start_time": 183.56,
+        "end_time": 185.32,
+        "text": " So we don't want to have to manually go in."
+    },
+    {
+        "start_time": 185.32,
+        "end_time": 188.12,
+        "text": " If we wanted to update this 4%, we wouldn't want to have"
+    },
+    {
+        "start_time": 188.12,
+        "end_time": 191.79999999999998,
+        "text": " to manually go in and change these in multiple locations."
+    },
+    {
+        "start_time": 191.79999999999998,
+        "end_time": 197.0,
+        "text": " So instead, pull this 4% out into a class variable."
+    },
+    {
+        "start_time": 197.0,
+        "end_time": 200.72,
+        "text": " And that's as easy as going up here to the top of the class"
+    },
+    {
+        "start_time": 200.72,
+        "end_time": 206.44,
+        "text": " and just saying that we want a raise amount equal to 1."
+    },
+    {
+        "start_time": 206.44,
+        "end_time": 208.8,
+        "text": " And we'll just do that at 4% still."
+    },
+    {
+        "start_time": 208.8,
+        "end_time": 211.96,
+        "text": " So now, instead of hard coding, this 4% down here"
+    },
+    {
+        "start_time": 211.96,
+        "end_time": 216.24,
+        "text": " and our apply raise method, now let's go ahead and use this class"
+    },
+    {
+        "start_time": 216.24,
+        "end_time": 217.0,
+        "text": " variable."
+    },
+    {
+        "start_time": 217.0,
+        "end_time": 222.56,
+        "text": " Now, you might expect us to just be able to type in raise amount"
+    },
+    {
+        "start_time": 222.56,
+        "end_time": 223.16,
+        "text": " here."
+    },
+    {
+        "start_time": 223.16,
+        "end_time": 228.28,
+        "text": " But if I save that, and I'm going to comment out these lines here,"
+    },
+    {
+        "start_time": 228.28,
+        "end_time": 232.51999999999998,
+        "text": " so if I save that and run it, you can see that I got a name error."
+    },
+    {
+        "start_time": 232.51999999999998,
+        "end_time": 235.76,
+        "text": " And it says that raise amount is not defined."
+    },
+    {
+        "start_time": 235.76,
+        "end_time": 239.2,
+        "text": " And that's because when we access these class variables,"
+    },
+    {
+        "start_time": 239.2,
+        "end_time": 242.4,
+        "text": " we need to either access them through the class itself"
+    },
+    {
+        "start_time": 242.4,
+        "end_time": 244.44,
+        "text": " or an instance of the class."
+    },
+    {
+        "start_time": 244.44,
+        "end_time": 250.51999999999998,
+        "text": " So within the apply raise, I could either say employ not raise amount."
+    },
+    {
+        "start_time": 250.52,
+        "end_time": 254.96,
+        "text": " And if I save that and run it, then you can see that that works."
+    },
+    {
+        "start_time": 254.96,
+        "end_time": 257.72,
+        "text": " Or I can also access through the instance."
+    },
+    {
+        "start_time": 257.72,
+        "end_time": 260.04,
+        "text": " So I can do self.raise amount."
+    },
+    {
+        "start_time": 260.04,
+        "end_time": 262.84000000000003,
+        "text": " And if I run that, then you can see that that works as well."
+    },
+    {
+        "start_time": 262.84000000000003,
+        "end_time": 264.36,
+        "text": " Now, that might be a little confusing to you,"
+    },
+    {
+        "start_time": 264.36,
+        "end_time": 267.32,
+        "text": " because if these are class variables,"
+    },
+    {
+        "start_time": 267.32,
+        "end_time": 270.32,
+        "text": " then why can we access them from our instance?"
+    },
+    {
+        "start_time": 270.32,
+        "end_time": 272.72,
+        "text": " So let me print out a few lines here"
+    },
+    {
+        "start_time": 272.72,
+        "end_time": 275.40000000000003,
+        "text": " to get a better idea of what's going on."
+    },
+    {
+        "start_time": 275.40000000000003,
+        "end_time": 279.56,
+        "text": " So I'm going to go ahead and remove all of these lines here."
+    },
+    {
+        "start_time": 279.56,
+        "end_time": 281.44,
+        "text": " Actually, I'm going to keep this."
+    },
+    {
+        "start_time": 281.44,
+        "end_time": 285.72,
+        "text": " And I'm going to print out the employee one dot raise amount."
+    },
+    {
+        "start_time": 285.72,
+        "end_time": 291.88,
+        "text": " And I'm also going to print the employee dot raise amount."
+    },
+    {
+        "start_time": 291.88,
+        "end_time": 294.6,
+        "text": " And also, just to see all of our instances here,"
+    },
+    {
+        "start_time": 294.6,
+        "end_time": 299.32,
+        "text": " I'm going to also do the employee two dot raise amount"
+    },
+    {
+        "start_time": 299.32,
+        "end_time": 302.04,
+        "text": " so that we can see all of them together."
+    },
+    {
+        "start_time": 302.04,
+        "end_time": 305.04,
+        "text": " So now, if I go ahead and print these out,"
+    },
+    {
+        "start_time": 305.04,
+        "end_time": 308.72,
+        "text": " you can see that I can access this class variable"
+    },
+    {
+        "start_time": 308.72,
+        "end_time": 313.16,
+        "text": " from both my class itself, as well as from both instances."
+    },
+    {
+        "start_time": 313.16,
+        "end_time": 316.36,
+        "text": " Now, what's going on here is that when we try to access"
+    },
+    {
+        "start_time": 316.36,
+        "end_time": 319.32000000000005,
+        "text": " an attribute on an instance, it will first check"
+    },
+    {
+        "start_time": 319.32000000000005,
+        "end_time": 321.8,
+        "text": " if the instance contains that attribute."
+    },
+    {
+        "start_time": 321.8,
+        "end_time": 325.48,
+        "text": " And if it doesn't, then it will see if the class or any class"
+    },
+    {
+        "start_time": 325.48,
+        "end_time": 328.20000000000005,
+        "text": " that it inherits from contains that attribute."
+    },
+    {
+        "start_time": 328.20000000000005,
+        "end_time": 332.56,
+        "text": " So when we access raise amount from our instances here,"
+    },
+    {
+        "start_time": 332.56,
+        "end_time": 335.16,
+        "text": " they don't actually have that attribute themselves."
+    },
+    {
+        "start_time": 335.16,
+        "end_time": 338.36,
+        "text": " They're accessing the classes raise amount attribute."
+    },
+    {
+        "start_time": 338.36,
+        "end_time": 340.28000000000003,
+        "text": " Now, there's a little trick that we can do here"
+    },
+    {
+        "start_time": 340.28000000000003,
+        "end_time": 343.04,
+        "text": " to get a better idea of what's going on."
+    },
+    {
+        "start_time": 343.04,
+        "end_time": 349.08000000000004,
+        "text": " So I'm going to go ahead and print out the namespace of employee one."
+    },
+    {
+        "start_time": 349.08000000000004,
+        "end_time": 353.3,
+        "text": " And we can do that by printing out employee one, double underscore,"
+    },
+    {
+        "start_time": 353.3,
+        "end_time": 354.04,
+        "text": " dict."
+    },
+    {
+        "start_time": 354.04,
+        "end_time": 360.88,
+        "text": " So now, if I run this, if I were to access these names or email or pay,"
+    },
+    {
+        "start_time": 360.88,
+        "end_time": 363.6,
+        "text": " then these are the values that they would return."
+    },
+    {
+        "start_time": 363.6,
+        "end_time": 367.48,
+        "text": " But you can see that there's no raise amount here in this list."
+    },
+    {
+        "start_time": 367.48,
+        "end_time": 372.56,
+        "text": " Now, if I print it out the employee, dict, and run that,"
+    },
+    {
+        "start_time": 372.56,
+        "end_time": 375.32,
+        "text": " now we're going to get a few things here that we don't necessarily"
+    },
+    {
+        "start_time": 375.32,
+        "end_time": 376.76,
+        "text": " care about."
+    },
+    {
+        "start_time": 376.76,
+        "end_time": 379.24,
+        "text": " But if we look down here, then we can see"
+    },
+    {
+        "start_time": 379.24,
+        "end_time": 382.96000000000004,
+        "text": " that the class does contain this raise amount attribute."
+    },
+    {
+        "start_time": 382.96000000000004,
+        "end_time": 385.76,
+        "text": " And that is the value that our instances see"
+    },
+    {
+        "start_time": 385.76,
+        "end_time": 390.16,
+        "text": " when we access that raise amount attribute from our instances."
+    },
+    {
+        "start_time": 390.16,
+        "end_time": 392.72,
+        "text": " Now, let me show you an important concept here."
+    },
+    {
+        "start_time": 392.72,
+        "end_time": 395.92,
+        "text": " So I'm going to go ahead and comment this out."
+    },
+    {
+        "start_time": 395.92,
+        "end_time": 398.8,
+        "text": " And I'm going to take this employee raise amount."
+    },
+    {
+        "start_time": 398.8,
+        "end_time": 404.84000000000003,
+        "text": " And I'm going to set this equal to 1.05."
+    },
+    {
+        "start_time": 404.84000000000003,
+        "end_time": 409.52000000000004,
+        "text": " And now I'm going to uncomment out our print statements here and rerun this code."
+    },
+    {
+        "start_time": 409.52000000000004,
+        "end_time": 415.84000000000003,
+        "text": " And you can see that it changed the raise amount for the class and all of the instances."
+    },
+    {
+        "start_time": 415.84000000000003,
+        "end_time": 421.76,
+        "text": " Now, what if I was to set the raise amount using an instance instead of using the class?"
+    },
+    {
+        "start_time": 421.76,
+        "end_time": 426.56,
+        "text": " So instead of doing employee dot raise amount equals 5%,"
+    },
+    {
+        "start_time": 426.56,
+        "end_time": 430.36,
+        "text": " I'm going to say employee 1 dot raise amount equals 5%."
+    },
+    {
+        "start_time": 430.36,
+        "end_time": 434.71999999999997,
+        "text": " So if I run this now, now this might be a little unexpected."
+    },
+    {
+        "start_time": 434.71999999999997,
+        "end_time": 439.08,
+        "text": " You can see that it only changed the raise amount for employee 1."
+    },
+    {
+        "start_time": 439.08,
+        "end_time": 442.0,
+        "text": " It's the only one that has this 5%."
+    },
+    {
+        "start_time": 442.0,
+        "end_time": 443.68,
+        "text": " So why did it do that?"
+    },
+    {
+        "start_time": 443.68,
+        "end_time": 448.2,
+        "text": " Well, when we made this assignment, it actually created the raise amount"
+    },
+    {
+        "start_time": 448.2,
+        "end_time": 450.96,
+        "text": " attribute within employee 1."
+    },
+    {
+        "start_time": 450.96,
+        "end_time": 458.2,
+        "text": " So if I go back up here and print back out employee 1's namespace,"
+    },
+    {
+        "start_time": 458.2,
+        "end_time": 461.96,
+        "text": " and I'm going to do this under the assignment."
+    },
+    {
+        "start_time": 461.96,
+        "end_time": 467.28,
+        "text": " So now if I run that, now you can see that employee 1 has raise amount"
+    },
+    {
+        "start_time": 467.28,
+        "end_time": 471.03999999999996,
+        "text": " within its namespace equal to 5%."
+    },
+    {
+        "start_time": 471.03999999999996,
+        "end_time": 475.12,
+        "text": " And it finds this within its own namespace and returns that value"
+    },
+    {
+        "start_time": 475.12,
+        "end_time": 477.47999999999996,
+        "text": " before going and searching the class."
+    },
+    {
+        "start_time": 477.48,
+        "end_time": 481.36,
+        "text": " And we didn't set that raise amount on employee 2."
+    },
+    {
+        "start_time": 481.36,
+        "end_time": 484.72,
+        "text": " So that still falls back to the class's value."
+    },
+    {
+        "start_time": 484.72,
+        "end_time": 487.0,
+        "text": " Now that's an important concept to understand."
+    },
+    {
+        "start_time": 487.0,
+        "end_time": 490.0,
+        "text": " Because up here in our apply raise method,"
+    },
+    {
+        "start_time": 490.0,
+        "end_time": 492.52000000000004,
+        "text": " we can see that we could get different results,"
+    },
+    {
+        "start_time": 492.52000000000004,
+        "end_time": 498.16,
+        "text": " depending on whether we did the self, which is the instance, raise amount,"
+    },
+    {
+        "start_time": 498.16,
+        "end_time": 501.36,
+        "text": " or the employee class raise amount."
+    },
+    {
+        "start_time": 501.36,
+        "end_time": 506.40000000000003,
+        "text": " So in this case, I think I'm going to go ahead and leave this as self dot raise amount."
+    },
+    {
+        "start_time": 506.4,
+        "end_time": 510.96,
+        "text": " Because that will give us the ability to change that amount for a single instance"
+    },
+    {
+        "start_time": 510.96,
+        "end_time": 512.4,
+        "text": " if we really wanted to."
+    },
+    {
+        "start_time": 512.4,
+        "end_time": 517.8,
+        "text": " So if I wanted to change employee 1's raise amount, then I could go ahead and do that."
+    },
+    {
+        "start_time": 517.8,
+        "end_time": 523.3199999999999,
+        "text": " And when I did apply raise, then it would use the employee 1's raise amount"
+    },
+    {
+        "start_time": 523.3199999999999,
+        "end_time": 525.72,
+        "text": " instead of the class's raise amount."
+    },
+    {
+        "start_time": 525.72,
+        "end_time": 532.72,
+        "text": " And also using self here will allow any subclass to override that constant if they wanted to."
+    },
+    {
+        "start_time": 532.72,
+        "end_time": 535.56,
+        "text": " And we'll look at subclassing in a future video."
+    },
+    {
+        "start_time": 535.56,
+        "end_time": 541.8,
+        "text": " So now let's look at another example of a class variable where it wouldn't really make sense to use self."
+    },
+    {
+        "start_time": 541.8,
+        "end_time": 546.16,
+        "text": " So let's say that we wanted to keep track of how many employees that we have."
+    },
+    {
+        "start_time": 546.16,
+        "end_time": 551.2399999999999,
+        "text": " So the number of employees should be the same for all instances of our class."
+    },
+    {
+        "start_time": 551.2399999999999,
+        "end_time": 561.1999999999999,
+        "text": " So if I created a class variable up here, I'm just going to go ahead and call this num of employees is equal to zero for now."
+    },
+    {
+        "start_time": 561.2,
+        "end_time": 566.5600000000001,
+        "text": " And each time we create a new employee, I'm going to increment that by one."
+    },
+    {
+        "start_time": 566.5600000000001,
+        "end_time": 574.44,
+        "text": " And I can do that within the init method since the init method runs every time we create a new employee."
+    },
+    {
+        "start_time": 574.44,
+        "end_time": 581.6800000000001,
+        "text": " So within here, I'm going to do employee that number of employees plus equals one."
+    },
+    {
+        "start_time": 581.6800000000001,
+        "end_time": 588.5200000000001,
+        "text": " Now, I'm definitely going to use employee that number of employees here instead of self that number of employees."
+    },
+    {
+        "start_time": 588.52,
+        "end_time": 596.72,
+        "text": " Because with the raises, it's nice to have that constant class value that can be overridden per instance if we really need it to be."
+    },
+    {
+        "start_time": 596.72,
+        "end_time": 605.1999999999999,
+        "text": " But in this case, there's no use case I can think of where we would want our total number of employees to be different for any one instance."
+    },
+    {
+        "start_time": 605.1999999999999,
+        "end_time": 611.96,
+        "text": " So for now, I'm going to go down here to the bottom and go ahead and delete all of this."
+    },
+    {
+        "start_time": 611.96,
+        "end_time": 617.56,
+        "text": " And I'm going to print out employee dot number of employees."
+    },
+    {
+        "start_time": 617.56,
+        "end_time": 627.28,
+        "text": " So now if I go ahead and run that, you can see that it returned to because it was incremented twice when we instantiated both of our employees here."
+    },
+    {
+        "start_time": 627.28,
+        "end_time": 634.8,
+        "text": " If I was to put this print statement above where we instantiated those employees, then you can see that it was zero."
+    },
+    {
+        "start_time": 634.8,
+        "end_time": 638.28,
+        "text": " And we created two employees and then it printed out to."
+    },
+    {
+        "start_time": 638.28,
+        "end_time": 641.16,
+        "text": " Okay, so I think that is going to do it for this video."
+    },
+    {
+        "start_time": 641.16,
+        "end_time": 647.52,
+        "text": " Now, I know that that was a lot to take in, but hopefully now you better understand the difference between instance variables and class variables."
+    },
+    {
+        "start_time": 647.52,
+        "end_time": 649.4399999999999,
+        "text": " And when you would use each one."
+    },
+    {
+        "start_time": 649.4399999999999,
+        "end_time": 656.16,
+        "text": " So one of the obvious next questions is, well, if we have class variables, then are there also class methods?"
+    },
+    {
+        "start_time": 656.16,
+        "end_time": 661.6,
+        "text": " And the answer is yes, there are these things called static methods and also class methods."
+    },
+    {
+        "start_time": 661.6,
+        "end_time": 664.64,
+        "text": " And we'll look at the difference between those in the next video."
+    },
+    {
+        "start_time": 664.64,
+        "end_time": 668.84,
+        "text": " But if you do have any questions about what we covered here, then feel free to ask in the comment section below."
+    },
+    {
+        "start_time": 668.84,
+        "end_time": 670.4,
+        "text": " And I'll do my best to answer those."
+    },
+    {
+        "start_time": 670.4,
+        "end_time": 674.6,
+        "text": " If you enjoy these tutorials and would like to support them, then there are several ways you can do that."
+    },
+    {
+        "start_time": 674.6,
+        "end_time": 677.84,
+        "text": " The easiest way is to simply like the video and give it a thumbs up."
+    },
+    {
+        "start_time": 677.84,
+        "end_time": 681.84,
+        "text": " And also, it's a huge help to share these videos with anyone who you think would find them useful."
+    },
+    {
+        "start_time": 681.84,
+        "end_time": 684.84,
+        "text": " And if you have the means, you can contribute through Patreon."
+    },
+    {
+        "start_time": 684.84,
+        "end_time": 687.8000000000001,
+        "text": " And there's a link to that page in the description section below."
+    },
+    {
+        "start_time": 687.8000000000001,
+        "end_time": 691.08,
+        "text": " Be sure to subscribe for future videos and thank you all for watching."
+    }
+]

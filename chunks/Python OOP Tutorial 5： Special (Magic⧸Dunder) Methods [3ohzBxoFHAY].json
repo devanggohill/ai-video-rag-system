@@ -1,0 +1,836 @@
+[
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 0.0,
+        "end_time": 3.84,
+        "text": " Hey everybody, how's it going? In this video we'll be learning about special methods that we can"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 3.84,
+        "end_time": 8.64,
+        "text": " use within our classes and some people call these magic methods. Now these special methods allow"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 8.64,
+        "end_time": 14.08,
+        "text": " us to emulate some built-in behavior within Python and it's also how we implement operator overloading."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 14.08,
+        "end_time": 18.88,
+        "text": " So what I mean by that is for example when we add two integers together so down here I'm going"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 18.88,
+        "end_time": 24.64,
+        "text": " to print out one plus two and when we add two strings together so I'm going to print out a plus b."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 24.64,
+        "end_time": 29.92,
+        "text": " If I run this code then you can see that the behavior when we add two strings together"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 29.92,
+        "end_time": 34.16,
+        "text": " is different than when we add two integers together so the strings were just concatenated"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 34.16,
+        "end_time": 38.72,
+        "text": " and the integers were actually added together. So depending on what objects you're working with"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 38.72,
+        "end_time": 45.28,
+        "text": " the addition actually has different behavior and also if we were to print out our employee"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 45.28,
+        "end_time": 50.0,
+        "text": " instance here then you can see that we just get this vague employee object and it would be nice"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 50.0,
+        "end_time": 54.24,
+        "text": " if we could change this behavior to print out something a little bit more user friendly and that's"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 54.24,
+        "end_time": 58.72,
+        "text": " what these special methods are going to allow us to do. So by defining our own special methods"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 58.72,
+        "end_time": 63.92,
+        "text": " we'll be able to change some of this built-in behavior and operations. So these special methods are"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 63.92,
+        "end_time": 69.2,
+        "text": " always surrounded by double underscores so a lot of people call these double underscores dunder."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 69.2,
+        "end_time": 74.24000000000001,
+        "text": " So if you're ever here someone say something like dunder and knit then they mean a knit surrounded"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 74.24000000000001,
+        "end_time": 79.04,
+        "text": " by double underscores. So speaking of dunder and knit that is a special method that we've already"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 79.04,
+        "end_time": 83.36,
+        "text": " been using and are familiar with and it's probably the first and most common special method that"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 83.36,
+        "end_time": 89.12,
+        "text": " people use when working with classes. So just like we learned in previous videos this special"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 89.12,
+        "end_time": 94.96,
+        "text": " dunder and knit method is implicitly called when we create our employee objects here and it comes"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 94.96,
+        "end_time": 100.32,
+        "text": " in and sets all of our attributes for us. So let's take a look at some other common special methods."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 100.32,
+        "end_time": 105.52,
+        "text": " So two more common special methods that we should probably always implement are this dunder"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 105.6,
+        "end_time": 115.03999999999999,
+        "text": " REPR and dunder STR. Now these are what are implicitly called. Anytime we run REPR on one of our"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 115.03999999999999,
+        "end_time": 121.84,
+        "text": " objects or STR on one of our objects and these are what we're going to use to fix our problem of"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 121.84,
+        "end_time": 126.72,
+        "text": " printing out this vague employee object when we print it out our employee instance here."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 126.72,
+        "end_time": 132.32,
+        "text": " Now I have an earlier video on the difference between these two methods but in short"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 132.4,
+        "end_time": 138.32,
+        "text": " REPR is meant to be an unambiguous representation of the object and should be used for debugging"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 138.32,
+        "end_time": 144.64,
+        "text": " and logging and things like that. It's really meant to be seen by other developers and STR is meant"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 144.64,
+        "end_time": 150.48,
+        "text": " to be more of a readable representation of an object and is meant to be used as a display to the"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 150.48,
+        "end_time": 155.6,
+        "text": " end user. So let's go ahead and write code for these and take a look at the difference. So first"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 155.6,
+        "end_time": 163.6,
+        "text": " we want to be sure to at least have an REPR method because if we have this without an STR"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 163.6,
+        "end_time": 170.07999999999998,
+        "text": " then calling STR on an employee will just use the REPR as a fallback. So it's good to have this as a"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 170.07999999999998,
+        "end_time": 175.12,
+        "text": " minimum. Now good rule of thumb when creating this method is to try to display something that you"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 175.12,
+        "end_time": 181.44,
+        "text": " can copy and paste back in the Python code that would recreate that same object. So for example here"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 181.44,
+        "end_time": 188.07999999999998,
+        "text": " if I was to come in here and return so we would want this to be something that we could"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 188.07999999999998,
+        "end_time": 194.0,
+        "text": " use to recreate this object. So I'm going to say employee and then in quotes I'm just going to put"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 194.0,
+        "end_time": 201.76,
+        "text": " a placeholder there and I'm going to do quotes again for the last name and then I'll do another"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 201.76,
+        "end_time": 209.12,
+        "text": " placeholder for the pay and then I'll just go ahead and create a format string here and let's do"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 209.12,
+        "end_time": 217.76,
+        "text": " self.First, self.last and self.pay. So again what I was doing here is that I was trying to return"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 217.76,
+        "end_time": 223.12,
+        "text": " a string that I can use to recreate the object. So to show you what I mean let's go ahead and print"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 223.12,
+        "end_time": 228.64000000000001,
+        "text": " out this employee one again. So first I'm just going to go ahead and comment out these lines here."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 228.64000000000001,
+        "end_time": 235.84,
+        "text": " Now remember when I printed out this instance before then we got this vague employee output here"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 235.84,
+        "end_time": 241.76,
+        "text": " but now whenever I rerun this with this RAPR method. Now you can see that it returned the string"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 241.76,
+        "end_time": 248.48000000000002,
+        "text": " that we specified in our RAPR method and you can see how if I wanted to recreate this employee"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 248.48000000000002,
+        "end_time": 255.2,
+        "text": " object then I can just copy this output and it's the exact same thing that we used to create that"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 255.2,
+        "end_time": 261.04,
+        "text": " employee to begin with. So now let's go ahead and fill in the code for our Dunder String method."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 261.04,
+        "end_time": 266.24,
+        "text": " So this is meant to be more readable for an end user. So this is a little bit more arbitrary"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 266.24,
+        "end_time": 272.48,
+        "text": " but to print out this employee let's see I'll just say something like I'll do a return and I'll"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 272.48,
+        "end_time": 278.48,
+        "text": " do a placeholder for their full name and a placeholder for their email and then I'll just go ahead"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 278.48,
+        "end_time": 289.04,
+        "text": " and pass those in. So I'll do self.fullname and then I'll also do self.email. So now if I print out this"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 289.04,
+        "end_time": 295.20000000000005,
+        "text": " employee object again now it should be used that Dunder String method instead. So now when we"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 295.20000000000005,
+        "end_time": 300.40000000000003,
+        "text": " print out that employee object it's printing out the employee's full name and email address."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 300.40000000000003,
+        "end_time": 307.20000000000005,
+        "text": " Now we can still access the RAPR and the StR specifically if I was to go in here and print both"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 307.20000000000005,
+        "end_time": 314.72,
+        "text": " of these out and then let me go ahead and close those off and I'll comment out that. Now really when"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 314.72,
+        "end_time": 321.76000000000005,
+        "text": " we run this RAPR and STR what's actually going on in the background is that it's directly calling"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 321.76000000000005,
+        "end_time": 328.96000000000004,
+        "text": " those special methods. So let me go ahead and copy these out and instead it's actually calling"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 328.96000000000004,
+        "end_time": 336.88000000000005,
+        "text": " this double underscore RAPR and then if I go ahead and grab this then I'll also print out the"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 337.84000000000003,
+        "end_time": 344.0,
+        "text": " STR and if I run that then you can see that we got the exact same object by calling those directly."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 344.0,
+        "end_time": 350.56,
+        "text": " So these two special methods allow us to change how our objects are printed and displayed. Now to be"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 350.56,
+        "end_time": 358.24,
+        "text": " honest unless you're writing some more complicated classes these three methods of a knit RAPR and"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 358.24,
+        "end_time": 364.32,
+        "text": " STR will be the ones that you'll probably use most often. But let's go ahead and look at a few more"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 364.32,
+        "end_time": 369.12,
+        "text": " just so we can get an idea of how these work. Now there are also a lot of special methods for"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 369.12,
+        "end_time": 375.92,
+        "text": " arithmetic. So like we saw before when we added those two integers together so if I was to say"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 375.92,
+        "end_time": 382.56,
+        "text": " print 1 plus print 2. Now if I go ahead and run this now what this is actually doing is it's using a"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 382.56,
+        "end_time": 390.56,
+        "text": " special method in the background called DunderAdd. So I can actually access this directly if I use the"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 390.56,
+        "end_time": 399.04,
+        "text": " integer object I can do DunderAdd and I can pass in arguments of 1 and 2. So if I run that then you"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 399.04,
+        "end_time": 405.36,
+        "text": " can see that that gives us the same result and strings are actually using their own DunderAdd method."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 405.36,
+        "end_time": 415.12,
+        "text": " So if I use a string object and do a DunderAdd and pass in a character of A and a character of B"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 415.12,
+        "end_time": 420.24,
+        "text": " and run that then you can see that the strings DunderAdd actually concats those together."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 421.52,
+        "end_time": 428.4,
+        "text": " So we can actually customize how addition works for our objects by creating that DunderAdd method."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 428.4,
+        "end_time": 433.6,
+        "text": " So let's say that with our employee class we wanted to be able to calculate total salaries just by"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 433.6,
+        "end_time": 438.32,
+        "text": " adding employees together. Now that's kind of a contrived example because if I was to make a class"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 438.32,
+        "end_time": 442.72,
+        "text": " like that in real life then it's probably better to be explicit about what you're adding together."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 442.72,
+        "end_time": 447.20000000000005,
+        "text": " But just for the sake of this example let's go ahead and see how we do this and we'll look at some"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 447.20000000000005,
+        "end_time": 453.04,
+        "text": " better real world examples from the standard library here in just a minute. So if I wanted to add two"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 453.04,
+        "end_time": 459.36,
+        "text": " employees together and have the result be their combined salaries then we're going to have to create"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 459.36,
+        "end_time": 465.44000000000005,
+        "text": " a DunderAdd method. So I'll go ahead and do that and this is going to take in self which is going to"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 465.44000000000005,
+        "end_time": 470.72,
+        "text": " be what's on the left side of the addition and other which will be on the right side of the addition."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 470.72,
+        "end_time": 476.24,
+        "text": " And for this example we're just going to assume that these are both employee objects. So we want to"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 476.24,
+        "end_time": 486.64000000000004,
+        "text": " return self.pay and added to other.pay. So when we add two employees together it's going to give us"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 486.64000000000004,
+        "end_time": 494.16,
+        "text": " their combined pay added together. So let's go ahead and see if this works. So here I can just print out"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 494.16,
+        "end_time": 501.28000000000003,
+        "text": " employee one plus employee two. And if I go ahead and run that you can see that when we added"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 501.28000000000003,
+        "end_time": 506.88000000000005,
+        "text": " these two employee objects together that it gave us their combined salaries. Now if we didn't have"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 506.88000000000005,
+        "end_time": 512.5600000000001,
+        "text": " this DunderAdd method and I copy and I comment out that then you can see if I try to run that"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 512.5600000000001,
+        "end_time": 516.72,
+        "text": " then it gives us an error here and it says that it doesn't know how to add these two employees"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 516.72,
+        "end_time": 523.0400000000001,
+        "text": " together. So if we put that back in then we are telling it how we want to add these employees"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 523.04,
+        "end_time": 527.5999999999999,
+        "text": " together. So if I run that then you can see that that works. Now there are all kinds of these"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 527.5999999999999,
+        "end_time": 533.28,
+        "text": " special methods for arithmetic. And if I go to the documentation here you can see that there are"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 533.76,
+        "end_time": 540.0799999999999,
+        "text": " special methods for subtracting, multiplying, dividing and plenty of others. So let's go ahead and"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 540.0799999999999,
+        "end_time": 545.36,
+        "text": " run through one more example here before we look at some of these real world examples in the standard"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 545.36,
+        "end_time": 552.48,
+        "text": " library. So if you have ever used the LEN function to check the length of a list or a string. Now this"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 552.48,
+        "end_time": 558.64,
+        "text": " is also a special method. So if I wanted to print the length of a string. So for example I could"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 558.64,
+        "end_time": 566.16,
+        "text": " say print LEN of the string test. And let me go ahead and get rid of that print statement there."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 566.16,
+        "end_time": 571.36,
+        "text": " If I run that you can see that that string is four characters long. Now this is also just using a"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 571.36,
+        "end_time": 578.4,
+        "text": " special Dunder method in the background. So if instead I was to print test and on that string"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 578.4,
+        "end_time": 585.1999999999999,
+        "text": " object I could actually specifically run that Dunder length method. And if I run that then you"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 585.1999999999999,
+        "end_time": 591.4399999999999,
+        "text": " can see that we get the same result. So if we want this LEN function to work on our objects then we'll"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 591.4399999999999,
+        "end_time": 599.04,
+        "text": " have to create a Dunder LEN method. So let's say that for example when we ran LEN on our employee"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 599.04,
+        "end_time": 604.64,
+        "text": " instance that we wanted it to return the total number of characters in their full name. And maybe"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 604.64,
+        "end_time": 608.96,
+        "text": " this could be useful if someone's writing a document and needs to know how many characters the"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 608.96,
+        "end_time": 617.28,
+        "text": " employee's name will take up. So I can create this Dunder LEN method just by saying DEF Dunder LEN."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 617.28,
+        "end_time": 626.96,
+        "text": " And this is only going to take in self. And now for this I just want to return the length of self.full name."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 626.96,
+        "end_time": 635.12,
+        "text": " So now we can actually use this LEN function on our objects. So if I was to pass in employee one here"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 635.12,
+        "end_time": 640.48,
+        "text": " and print that out then you can see that we get 13 characters when their full name is printed out."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 640.48,
+        "end_time": 645.44,
+        "text": " Now there are a ton of other special methods that we could go over. So you can use these to customize"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 645.44,
+        "end_time": 650.88,
+        "text": " how objects are compared, how they check for equality, and a lot of other useful stuff that we're"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 650.88,
+        "end_time": 655.76,
+        "text": " not going to be able to fit into one video. But if you go to the documentation then you can see a"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 655.76,
+        "end_time": 660.08,
+        "text": " short description of all the ones that you can use. And I'll put a link to that page in the description"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 660.08,
+        "end_time": 664.4,
+        "text": " section below. So now let's go ahead and take a look at some real-world examples in the standard"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 664.4,
+        "end_time": 670.08,
+        "text": " library so that we can see how useful these can be in real code. So I've got the DateTime module"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 670.08,
+        "end_time": 677.2,
+        "text": " pulled up here. So in the DateTime module I'm just going to do a search here for Dunder add. So the"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 677.2,
+        "end_time": 682.08,
+        "text": " first result that we land on here is from the Time Delta class. And you can see that they are"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 682.8000000000001,
+        "end_time": 688.88,
+        "text": " checking if the other object that they're adding against is another Time Delta. And to add those"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 688.88,
+        "end_time": 695.2,
+        "text": " together they are just returning another Time Delta with the days, seconds, and microseconds"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 695.2,
+        "end_time": 700.4000000000001,
+        "text": " added up from both of those. And if the other object isn't a Time Delta and it's going to come down"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 700.4000000000001,
+        "end_time": 705.44,
+        "text": " here to this return not implemented. Now that's something that we didn't go over in our examples."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 705.44,
+        "end_time": 710.72,
+        "text": " But basically when they return not implemented they don't want to throw an error because the other"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 710.72,
+        "end_time": 717.44,
+        "text": " object might know how to handle that operation. So returning not implemented is a way to fall back"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 717.44,
+        "end_time": 722.24,
+        "text": " on the other object to see if it knows how to handle the operation. And if none of them know how"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 722.24,
+        "end_time": 727.12,
+        "text": " to handle it then it will eventually throw an error. Okay so let's go ahead and take another"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 727.12,
+        "end_time": 733.52,
+        "text": " look at another example. So I'm going to search here for the Date class. So now we're here within"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 733.52,
+        "end_time": 739.28,
+        "text": " the Date class and I'm just going to scroll down here a little bit. And here we can see that they"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 739.28,
+        "end_time": 745.36,
+        "text": " have their Dunder REPR method. And you can see that they give some examples of what the output"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 745.36,
+        "end_time": 750.9599999999999,
+        "text": " should look like. And just like we talked about earlier it looks just like how you would create a"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 750.9599999999999,
+        "end_time": 756.4,
+        "text": " Date object. And if we scroll down a little bit further here. Now here we can see that they're"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 756.4,
+        "end_time": 763.8399999999999,
+        "text": " setting their DunderString method equal to the ISO format function. So when you print the date"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 763.8399999999999,
+        "end_time": 768.8,
+        "text": " it'll actually print out the ISO format. So that's pretty interesting. So you can see how learning"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 768.8,
+        "end_time": 773.12,
+        "text": " about these things makes it a little less intimidating to look around in the standard library."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 773.12,
+        "end_time": 777.04,
+        "text": " And it makes it a little easier to just be able to look under the hood and see what's going on."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 777.04,
+        "end_time": 781.3599999999999,
+        "text": " Now don't get me wrong there's a lot of complex code in here. But learning how these special"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 781.3599999999999,
+        "end_time": 786.4,
+        "text": " methods work is a big step towards better understanding a lot of what's going on in here."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 786.4,
+        "end_time": 790.4,
+        "text": " Okay so I think that is going to do it for this video. I hope this gave you a better idea of how"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 790.4,
+        "end_time": 794.8,
+        "text": " these special methods work and what's going on in the background when you're performing some of"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 794.8,
+        "end_time": 798.56,
+        "text": " these operations. But if you do have any questions about what we covered in the video then just"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 798.56,
+        "end_time": 802.56,
+        "text": " feel free to ask in the comment section below and I'll do my best to answer those. If you enjoyed"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 802.56,
+        "end_time": 805.68,
+        "text": " this tutorial and would like to support them then there are several ways you can do that."
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 805.68,
+        "end_time": 809.4399999999999,
+        "text": " The easiest way is to simply like the video and give it a thumbs up. And also it's a huge help"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 809.4399999999999,
+        "end_time": 812.7199999999999,
+        "text": " to share these videos with anyone who you think would find them useful. And if you have the"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 812.7199999999999,
+        "end_time": 816.56,
+        "text": " mains you can contribute through Patreon and there's a link to that page in the description section"
+    },
+    {
+        "video_id": "Python OOP Tutorial 5\uff1a Special (Magic\u29f8Dunder) Methods [3ohzBxoFHAY]",
+        "start_time": 816.56,
+        "end_time": 824.64,
+        "text": " below. Be sure to subscribe for future videos and thank you all for watching."
+    }
+]

@@ -1,0 +1,742 @@
+[
+    {
+        "start_time": 0.0,
+        "end_time": 2.0,
+        "text": " Hey there, how's it going everybody?"
+    },
+    {
+        "start_time": 2.0,
+        "end_time": 5.0,
+        "text": " In this video, we're going to be learning how to use the property decorator."
+    },
+    {
+        "start_time": 5.0,
+        "end_time": 9.92,
+        "text": " Now this allows us to give our class attributes, getter, setter, and deleter functionality"
+    },
+    {
+        "start_time": 9.92,
+        "end_time": 12.08,
+        "text": " like you may have seen in some other languages."
+    },
+    {
+        "start_time": 12.08,
+        "end_time": 15.92,
+        "text": " So if you've been following along with my object-oriented video so far, you may have noticed"
+    },
+    {
+        "start_time": 15.92,
+        "end_time": 19.72,
+        "text": " that I stripped down the employee class here a bit, and that's just so we can focus on these"
+    },
+    {
+        "start_time": 19.72,
+        "end_time": 22.2,
+        "text": " attributes without the other code getting in the way."
+    },
+    {
+        "start_time": 22.2,
+        "end_time": 26.88,
+        "text": " Okay, so so far with our employee class, some of you may have noticed that our email attribute"
+    },
+    {
+        "start_time": 26.88,
+        "end_time": 29.48,
+        "text": " depends on our first name and our last name."
+    },
+    {
+        "start_time": 29.48,
+        "end_time": 35.52,
+        "text": " So when we create our employee object here, it comes into our init method and it sets"
+    },
+    {
+        "start_time": 35.52,
+        "end_time": 43.2,
+        "text": " the first name, the last name, then it sets the email to our firstname.lastname at email.com."
+    },
+    {
+        "start_time": 43.2,
+        "end_time": 47.68,
+        "text": " And also we have this full name method down here which prints out the current first name"
+    },
+    {
+        "start_time": 47.68,
+        "end_time": 49.519999999999996,
+        "text": " and last name together."
+    },
+    {
+        "start_time": 49.519999999999996,
+        "end_time": 54.72,
+        "text": " So if I go down here and create this simple employee object and then print out the first"
+    },
+    {
+        "start_time": 54.72,
+        "end_time": 59.44,
+        "text": " name, email, and full name, you can see that all of these are what we would expect."
+    },
+    {
+        "start_time": 59.48,
+        "end_time": 64.8,
+        "text": " So the first name is John, the email is JohnSmith at email.com and the full name is both"
+    },
+    {
+        "start_time": 64.8,
+        "end_time": 66.28,
+        "text": " of those together."
+    },
+    {
+        "start_time": 66.28,
+        "end_time": 72.03999999999999,
+        "text": " So let's go here and now let's set our employee.firstname."
+    },
+    {
+        "start_time": 72.03999999999999,
+        "end_time": 76.75999999999999,
+        "text": " I'm just going to set that first name equal to Jim and rerun this."
+    },
+    {
+        "start_time": 76.75999999999999,
+        "end_time": 81.4,
+        "text": " So you can see down here that the first name was changed to Jim, but the email still has"
+    },
+    {
+        "start_time": 81.4,
+        "end_time": 83.24,
+        "text": " our old first name."
+    },
+    {
+        "start_time": 83.24,
+        "end_time": 87.6,
+        "text": " Now the full name method here doesn't have this problem because every time we run the"
+    },
+    {
+        "start_time": 87.6,
+        "end_time": 89.28,
+        "text": " full name method, it comes in a new name."
+    },
+    {
+        "start_time": 89.28,
+        "end_time": 93.48,
+        "text": " It comes in here and grabs the current first name and last name."
+    },
+    {
+        "start_time": 93.48,
+        "end_time": 96.56,
+        "text": " So what if the people who are using our class said that we need to fix this?"
+    },
+    {
+        "start_time": 96.56,
+        "end_time": 100.28,
+        "text": " So they don't want to change the email every time they change the first name or the last"
+    },
+    {
+        "start_time": 100.28,
+        "end_time": 101.28,
+        "text": " name."
+    },
+    {
+        "start_time": 101.28,
+        "end_time": 104.64,
+        "text": " So they want us to make it to where it updates the email automatically when either the"
+    },
+    {
+        "start_time": 104.64,
+        "end_time": 107.28,
+        "text": " first name or the last name is changed."
+    },
+    {
+        "start_time": 107.28,
+        "end_time": 111.08,
+        "text": " Now your first thought there might be to just create an email method just like we did"
+    },
+    {
+        "start_time": 111.08,
+        "end_time": 116.32,
+        "text": " here with our full name, but the problem with that is that it will break the code for"
+    },
+    {
+        "start_time": 116.32,
+        "end_time": 118.63999999999999,
+        "text": " everyone currently using the class."
+    },
+    {
+        "start_time": 118.63999999999999,
+        "end_time": 122.39999999999999,
+        "text": " So they would have to go through and change every instance of the email attribute with"
+    },
+    {
+        "start_time": 122.39999999999999,
+        "end_time": 123.39999999999999,
+        "text": " an email method."
+    },
+    {
+        "start_time": 123.39999999999999,
+        "end_time": 128.32,
+        "text": " Now this is usually where people from other languages like Java will bring up the benefits"
+    },
+    {
+        "start_time": 128.32,
+        "end_time": 130.28,
+        "text": " of getter and setter methods."
+    },
+    {
+        "start_time": 130.28,
+        "end_time": 134.04,
+        "text": " And it's a good point because this is where getter and setters really come in handy."
+    },
+    {
+        "start_time": 134.04,
+        "end_time": 138.6,
+        "text": " But we have the ability to do this within Python using the property decorator."
+    },
+    {
+        "start_time": 138.6,
+        "end_time": 144.4,
+        "text": " Now the property decorator allows us to define a method, but we can access it like an attribute."
+    },
+    {
+        "start_time": 144.4,
+        "end_time": 149.72,
+        "text": " So for example, let's go ahead and pull this email attribute out into a method similar"
+    },
+    {
+        "start_time": 149.72,
+        "end_time": 151.48000000000002,
+        "text": " to our full name method."
+    },
+    {
+        "start_time": 151.48000000000002,
+        "end_time": 158.28,
+        "text": " So I'm actually just going to copy the full name method here and paste this in."
+    },
+    {
+        "start_time": 158.28,
+        "end_time": 162.84,
+        "text": " And I'm going to call this email."
+    },
+    {
+        "start_time": 162.84,
+        "end_time": 167.0,
+        "text": " But instead of printing this out like the first name, I'm going to print this out like our"
+    },
+    {
+        "start_time": 167.0,
+        "end_time": 168.04000000000002,
+        "text": " email would show up."
+    },
+    {
+        "start_time": 168.04000000000002,
+        "end_time": 173.88,
+        "text": " So the first name dot last name at email dot com."
+    },
+    {
+        "start_time": 173.88,
+        "end_time": 179.04,
+        "text": " And so now I'm just going to come up here and remove our email attribute and save that."
+    },
+    {
+        "start_time": 179.04,
+        "end_time": 182.76,
+        "text": " So right now our email method is similar to our full name method."
+    },
+    {
+        "start_time": 182.76,
+        "end_time": 187.2,
+        "text": " So each time we ran it, it would get the current first name and last name."
+    },
+    {
+        "start_time": 187.2,
+        "end_time": 191.72,
+        "text": " But we'd also have to go through and change our code to where every email attribute is"
+    },
+    {
+        "start_time": 191.72,
+        "end_time": 192.96,
+        "text": " a method call."
+    },
+    {
+        "start_time": 192.96,
+        "end_time": 196.24,
+        "text": " So for example, where I'm printing this out down here, I would instead have to go down"
+    },
+    {
+        "start_time": 196.24,
+        "end_time": 200.12,
+        "text": " here and add parentheses to this dot email."
+    },
+    {
+        "start_time": 200.12,
+        "end_time": 205.0,
+        "text": " And so now if I run this here, you can see that this solved our problem where it set"
+    },
+    {
+        "start_time": 205.0,
+        "end_time": 207.76,
+        "text": " our email address to the new first name."
+    },
+    {
+        "start_time": 207.76,
+        "end_time": 213.04,
+        "text": " But this also means that anyone using our class would have to change their code also."
+    },
+    {
+        "start_time": 213.04,
+        "end_time": 214.16,
+        "text": " So that's not what we want."
+    },
+    {
+        "start_time": 214.16,
+        "end_time": 218.0,
+        "text": " So let's go ahead and take these parentheses back off."
+    },
+    {
+        "start_time": 218.0,
+        "end_time": 223.68,
+        "text": " So in order to continue accessing email like an attribute, I can just add a property"
+    },
+    {
+        "start_time": 223.68,
+        "end_time": 226.64000000000001,
+        "text": " decorator above this method."
+    },
+    {
+        "start_time": 226.64000000000001,
+        "end_time": 228.44,
+        "text": " So I'm going to go ahead and add this one."
+    },
+    {
+        "start_time": 228.44,
+        "end_time": 230.92,
+        "text": " So this is just at property."
+    },
+    {
+        "start_time": 230.92,
+        "end_time": 236.07999999999998,
+        "text": " And just by making that small change, now if I run our code, then you can see that that"
+    },
+    {
+        "start_time": 236.07999999999998,
+        "end_time": 237.07999999999998,
+        "text": " works."
+    },
+    {
+        "start_time": 237.07999999999998,
+        "end_time": 242.35999999999999,
+        "text": " So we're defining our email in our class like it's a method, but we're able to access it"
+    },
+    {
+        "start_time": 242.35999999999999,
+        "end_time": 244.0,
+        "text": " like an attribute."
+    },
+    {
+        "start_time": 244.0,
+        "end_time": 247.8,
+        "text": " And we could do this just as easily with full name as well."
+    },
+    {
+        "start_time": 247.8,
+        "end_time": 254.36,
+        "text": " So if I was to add this property decorator onto full name and then take off these parentheses"
+    },
+    {
+        "start_time": 254.36,
+        "end_time": 257.76,
+        "text": " there and run that, then you can see that that works also."
+    },
+    {
+        "start_time": 257.76,
+        "end_time": 262.59999999999997,
+        "text": " Now I know that goes against what I said about changing the code, but this is just an example."
+    },
+    {
+        "start_time": 262.59999999999997,
+        "end_time": 267.4,
+        "text": " And I also wanted to use the full name to show you an example of how you can use a setter."
+    },
+    {
+        "start_time": 267.4,
+        "end_time": 274.28,
+        "text": " So let's say for example that we wanted the ability to say employee1.full name and set"
+    },
+    {
+        "start_time": 274.28,
+        "end_time": 277.68,
+        "text": " it equal to let's just say Corey Schaefer."
+    },
+    {
+        "start_time": 277.68,
+        "end_time": 282.32,
+        "text": " And let's say that by setting this full name that we also wanted it to change our first"
+    },
+    {
+        "start_time": 282.32,
+        "end_time": 285.2,
+        "text": " name, our last name, and our email."
+    },
+    {
+        "start_time": 285.2,
+        "end_time": 286.88,
+        "text": " And right now we can't do this."
+    },
+    {
+        "start_time": 286.88,
+        "end_time": 291.88,
+        "text": " So if we only have the full name with the property decorator and I try to set this like"
+    },
+    {
+        "start_time": 291.88,
+        "end_time": 296.15999999999997,
+        "text": " this, if I run this here, you can see that we get an error there."
+    },
+    {
+        "start_time": 296.15999999999997,
+        "end_time": 300.08,
+        "text": " And if we look at the error, it says that we can't set the attribute."
+    },
+    {
+        "start_time": 300.08,
+        "end_time": 304.96,
+        "text": " Okay, so for now I'm just going to comment this out and rerun that."
+    },
+    {
+        "start_time": 304.96,
+        "end_time": 309.71999999999997,
+        "text": " So in order to do what we were trying to do there, we're going to have to use a setter."
+    },
+    {
+        "start_time": 309.71999999999997,
+        "end_time": 312.24,
+        "text": " And that's going to be another decorator."
+    },
+    {
+        "start_time": 312.24,
+        "end_time": 316.4,
+        "text": " Now this might look a little strange, but the name that we're going to use for our setter"
+    },
+    {
+        "start_time": 316.4,
+        "end_time": 318.71999999999997,
+        "text": " is going to be the name of the property."
+    },
+    {
+        "start_time": 318.71999999999997,
+        "end_time": 321.32,
+        "text": " So in this case it's going to be full name."
+    },
+    {
+        "start_time": 321.32,
+        "end_time": 324.79999999999995,
+        "text": " So I'm going to say at fullname.setter."
+    },
+    {
+        "start_time": 324.79999999999995,
+        "end_time": 330.08,
+        "text": " And then underneath this decorator, we just need to create another method with the same"
+    },
+    {
+        "start_time": 330.08,
+        "end_time": 331.08,
+        "text": " name."
+    },
+    {
+        "start_time": 331.08,
+        "end_time": 334.28,
+        "text": " So this is going to be a method with full name."
+    },
+    {
+        "start_time": 334.28,
+        "end_time": 337.91999999999996,
+        "text": " This is going to take in self and I'm going to call this name."
+    },
+    {
+        "start_time": 337.91999999999996,
+        "end_time": 341.4,
+        "text": " Now this name value here is the value that we are trying to set."
+    },
+    {
+        "start_time": 341.4,
+        "end_time": 345.03999999999996,
+        "text": " So in this case down here, it would be this full name here."
+    },
+    {
+        "start_time": 345.04,
+        "end_time": 350.52000000000004,
+        "text": " So I'm going to come in here and we're going to set the first name and the last name using"
+    },
+    {
+        "start_time": 350.52000000000004,
+        "end_time": 352.36,
+        "text": " this full name here."
+    },
+    {
+        "start_time": 352.36,
+        "end_time": 359.92,
+        "text": " So what we can do is we can just split that name that we passed in on the space separator."
+    },
+    {
+        "start_time": 359.92,
+        "end_time": 364.96000000000004,
+        "text": " So I'll say first, last is equal to name.split."
+    },
+    {
+        "start_time": 364.96000000000004,
+        "end_time": 366.88,
+        "text": " We'll split on that space."
+    },
+    {
+        "start_time": 366.88,
+        "end_time": 370.04,
+        "text": " So that's going to split that name into two parts."
+    },
+    {
+        "start_time": 370.04,
+        "end_time": 374.08000000000004,
+        "text": " And the first part before the space will be the first name and the second part after"
+    },
+    {
+        "start_time": 374.08,
+        "end_time": 376.44,
+        "text": " the space will be the last name."
+    },
+    {
+        "start_time": 376.44,
+        "end_time": 382.2,
+        "text": " So now we want to set our employees first name and last name equal to those values."
+    },
+    {
+        "start_time": 382.2,
+        "end_time": 392.76,
+        "text": " So I can just say self.first is equal to first and self.last is equal to last."
+    },
+    {
+        "start_time": 392.76,
+        "end_time": 397.84,
+        "text": " So now that I have that setter, if I come down here and uncomment out this line that gave"
+    },
+    {
+        "start_time": 397.84,
+        "end_time": 402.32,
+        "text": " us an error before and rerun that, then you can see that that works."
+    },
+    {
+        "start_time": 402.32,
+        "end_time": 407.68,
+        "text": " So what happened here is that whenever we set this full name equal to this name, it came"
+    },
+    {
+        "start_time": 407.68,
+        "end_time": 413.36,
+        "text": " into our setter here and it parsed the names from that value that we set and then it set"
+    },
+    {
+        "start_time": 413.36,
+        "end_time": 415.32,
+        "text": " our first name and last name."
+    },
+    {
+        "start_time": 415.32,
+        "end_time": 420.68,
+        "text": " And since we set the first name and last name, even when we printed out our email, it came"
+    },
+    {
+        "start_time": 420.68,
+        "end_time": 424.15999999999997,
+        "text": " in here and grabbed those correct values."
+    },
+    {
+        "start_time": 424.15999999999997,
+        "end_time": 426.8,
+        "text": " Now you can also make a deleter in the same way."
+    },
+    {
+        "start_time": 426.8,
+        "end_time": 431.08,
+        "text": " So let's say that if I was to delete the full name of our employee, that I wanted to run"
+    },
+    {
+        "start_time": 431.08,
+        "end_time": 432.84,
+        "text": " some kind of cleanup code."
+    },
+    {
+        "start_time": 432.84,
+        "end_time": 439.0,
+        "text": " So to do this, I'm just going to copy our setter here and paste this in below."
+    },
+    {
+        "start_time": 439.0,
+        "end_time": 443.91999999999996,
+        "text": " But instead of a setter, this is going to be a deleter for full name."
+    },
+    {
+        "start_time": 443.91999999999996,
+        "end_time": 445.0,
+        "text": " It's the leader."
+    },
+    {
+        "start_time": 445.0,
+        "end_time": 449.08,
+        "text": " And this won't be accepting any other values other than self."
+    },
+    {
+        "start_time": 449.08,
+        "end_time": 452.4,
+        "text": " And I'll just go ahead and remove these here."
+    },
+    {
+        "start_time": 452.4,
+        "end_time": 459.76,
+        "text": " And just so that we can see this doing something within here, I'm just going to say delete name."
+    },
+    {
+        "start_time": 459.76,
+        "end_time": 462.32,
+        "text": " Now I'm also just going to do a self."
+    },
+    {
+        "start_time": 462.32,
+        "end_time": 470.4,
+        "text": " First is equal to none and a self.last is equal to none."
+    },
+    {
+        "start_time": 470.4,
+        "end_time": 475.24,
+        "text": " So the deleter code there is what gets run whatever we delete and attribute."
+    },
+    {
+        "start_time": 475.24,
+        "end_time": 484.68,
+        "text": " So at the very bottom here, if I do a delete of employee 1.4 name and run that, then you"
+    },
+    {
+        "start_time": 484.68,
+        "end_time": 489.48,
+        "text": " can see here that it came in and ran that print statement that was in our deleter."
+    },
+    {
+        "start_time": 489.48,
+        "end_time": 493.8,
+        "text": " We also set our first name and last name equal to none values."
+    },
+    {
+        "start_time": 493.8,
+        "end_time": 495.96000000000004,
+        "text": " OK, so I think that's going to do it for this video."
+    },
+    {
+        "start_time": 495.96000000000004,
+        "end_time": 500.28000000000003,
+        "text": " I hope you got some ideas for how you can use the property decorator within your classes."
+    },
+    {
+        "start_time": 500.28000000000003,
+        "end_time": 505.08000000000004,
+        "text": " Now this is a nice feature because it allows us to access attributes without putting getters"
+    },
+    {
+        "start_time": 505.08000000000004,
+        "end_time": 506.6,
+        "text": " and setters everywhere."
+    },
+    {
+        "start_time": 506.6,
+        "end_time": 510.96000000000004,
+        "text": " But if we need that functionality, then it's easy to add in with the property decorator."
+    },
+    {
+        "start_time": 510.96000000000004,
+        "end_time": 515.28,
+        "text": " And if you do this correctly, then people using our class won't even need to change any"
+    },
+    {
+        "start_time": 515.28,
+        "end_time": 519.2,
+        "text": " of their code because they'll still be able to access those attributes in the same way"
+    },
+    {
+        "start_time": 519.32,
+        "end_time": 520.6,
+        "text": " that they did before."
+    },
+    {
+        "start_time": 520.6,
+        "end_time": 525.0,
+        "text": " Now that wasn't exactly the case in our example here because I changed the full name method"
+    },
+    {
+        "start_time": 525.0,
+        "end_time": 526.0,
+        "text": " into an attribute."
+    },
+    {
+        "start_time": 526.0,
+        "end_time": 530.48,
+        "text": " But I only did that because I wanted to show how we could use the full name as a setter"
+    },
+    {
+        "start_time": 530.48,
+        "end_time": 532.76,
+        "text": " to change the first name and the last name."
+    },
+    {
+        "start_time": 532.76,
+        "end_time": 536.48,
+        "text": " So you will want to be careful with changes like that if other people are already using"
+    },
+    {
+        "start_time": 536.48,
+        "end_time": 537.8000000000001,
+        "text": " your classes."
+    },
+    {
+        "start_time": 537.8000000000001,
+        "end_time": 541.12,
+        "text": " So if anyone has any questions about what we covered in this video, then feel free to ask"
+    },
+    {
+        "start_time": 541.12,
+        "end_time": 543.6,
+        "text": " in the comment section below and I'll do my best to answer those."
+    },
+    {
+        "start_time": 543.6,
+        "end_time": 546.32,
+        "text": " If you enjoyed this tutorial, some would like to support them."
+    },
+    {
+        "start_time": 546.32,
+        "end_time": 547.88,
+        "text": " Then there are some ways you can do that."
+    },
+    {
+        "start_time": 547.88,
+        "end_time": 550.68,
+        "text": " Now the easiest way is to simply like the video and give it a thumbs up."
+    },
+    {
+        "start_time": 550.68,
+        "end_time": 553.72,
+        "text": " And also it's a huge help to share these videos with anyone who you think would find them"
+    },
+    {
+        "start_time": 553.72,
+        "end_time": 554.72,
+        "text": " useful."
+    },
+    {
+        "start_time": 554.72,
+        "end_time": 557.6,
+        "text": " And if you have the means, you can contribute through Patreon and there's a link to that"
+    },
+    {
+        "start_time": 557.6,
+        "end_time": 559.72,
+        "text": " page in the description section below."
+    },
+    {
+        "start_time": 559.72,
+        "end_time": 562.12,
+        "text": " Be sure to subscribe for future videos and thank you all for watching."
+    }
+]

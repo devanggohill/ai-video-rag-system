@@ -1,0 +1,1117 @@
+[
+    {
+        "start_time": 0.0,
+        "end_time": 1.7,
+        "text": " Hey, everybody, how's it going?"
+    },
+    {
+        "start_time": 1.7,
+        "end_time": 5.82,
+        "text": " In our last video, we looked at the difference between instance variables and class variables."
+    },
+    {
+        "start_time": 5.82,
+        "end_time": 10.72,
+        "text": " In this video, we'll be learning about the difference between regular methods, class methods,"
+    },
+    {
+        "start_time": 10.72,
+        "end_time": 11.72,
+        "text": " and static methods."
+    },
+    {
+        "start_time": 11.72,
+        "end_time": 16.44,
+        "text": " A lot of people get confused as to the difference between class methods and static methods,"
+    },
+    {
+        "start_time": 16.44,
+        "end_time": 19.18,
+        "text": " so we'll definitely go over that in detail."
+    },
+    {
+        "start_time": 19.18,
+        "end_time": 24.76,
+        "text": " As we learned in our previous videos, regular methods in a class automatically take the"
+    },
+    {
+        "start_time": 24.76,
+        "end_time": 30.400000000000002,
+        "text": " instance as the first argument, and by convention, we were calling this self."
+    },
+    {
+        "start_time": 30.400000000000002,
+        "end_time": 35.04,
+        "text": " If a regular method automatically takes in the instance as the first argument, then how"
+    },
+    {
+        "start_time": 35.04,
+        "end_time": 40.28,
+        "text": " can we change this so that it instead automatically takes the class as the first argument?"
+    },
+    {
+        "start_time": 40.28,
+        "end_time": 43.24,
+        "text": " To do that, we're going to use class methods."
+    },
+    {
+        "start_time": 43.24,
+        "end_time": 50.08,
+        "text": " To turn a regular method into a class method, it's as easy as adding a decorator to the top"
+    },
+    {
+        "start_time": 50.08,
+        "end_time": 52.040000000000006,
+        "text": " called class method."
+    },
+    {
+        "start_time": 52.040000000000006,
+        "end_time": 54.08,
+        "text": " Let's go ahead and create one of these."
+    },
+    {
+        "start_time": 54.08,
+        "end_time": 58.08,
+        "text": " I'm going to create a new method here with that class method decorator."
+    },
+    {
+        "start_time": 58.08,
+        "end_time": 62.12,
+        "text": " I'm just going to call this set raise amount."
+    },
+    {
+        "start_time": 62.12,
+        "end_time": 67.56,
+        "text": " For this set raise amount method, I'm going to take in the class, and I'm going to take"
+    },
+    {
+        "start_time": 67.56,
+        "end_time": 69.16,
+        "text": " in an amount."
+    },
+    {
+        "start_time": 69.16,
+        "end_time": 72.08,
+        "text": " For now, we'll just put in a pass statement there."
+    },
+    {
+        "start_time": 72.08,
+        "end_time": 76.16,
+        "text": " If you'd like to learn more about how decorators work, then you can watch my video that goes"
+    },
+    {
+        "start_time": 76.16,
+        "end_time": 77.75999999999999,
+        "text": " into that in depth."
+    },
+    {
+        "start_time": 77.75999999999999,
+        "end_time": 81.16,
+        "text": " Basically, this is altering the functionality of our method."
+    },
+    {
+        "start_time": 81.16,
+        "end_time": 86.28,
+        "text": " Now, we receive the class as our first argument instead of the instance."
+    },
+    {
+        "start_time": 86.28,
+        "end_time": 92.0,
+        "text": " By convention with a regular method, we called this instance variable self."
+    },
+    {
+        "start_time": 92.0,
+        "end_time": 95.84,
+        "text": " There's a common convention for class variables too."
+    },
+    {
+        "start_time": 95.84,
+        "end_time": 97.8,
+        "text": " That is CLS."
+    },
+    {
+        "start_time": 97.8,
+        "end_time": 102.96,
+        "text": " We can't use the word class as the variable name here because the word has a different"
+    },
+    {
+        "start_time": 102.96,
+        "end_time": 104.96,
+        "text": " meaning within the language."
+    },
+    {
+        "start_time": 104.96,
+        "end_time": 110.75999999999999,
+        "text": " You can see here up at the top that we use the word class to create a new class."
+    },
+    {
+        "start_time": 110.84,
+        "end_time": 112.80000000000001,
+        "text": " That is a keyword in Python."
+    },
+    {
+        "start_time": 112.80000000000001,
+        "end_time": 116.0,
+        "text": " Instead, we're going to use CLS as our class variable name."
+    },
+    {
+        "start_time": 116.0,
+        "end_time": 122.64,
+        "text": " Within this set raise amount method, we are working with the class instead of the instance."
+    },
+    {
+        "start_time": 122.64,
+        "end_time": 128.8,
+        "text": " To show you what I mean by this, let's go ahead and set our class variable raise amount."
+    },
+    {
+        "start_time": 128.8,
+        "end_time": 133.16,
+        "text": " We'll say class dot raise amount."
+    },
+    {
+        "start_time": 133.16,
+        "end_time": 139.44,
+        "text": " We'll just set this equal to the amount argument that we are accepting from this method."
+    },
+    {
+        "start_time": 139.44,
+        "end_time": 144.07999999999998,
+        "text": " Down here at the bottom, I still have these two employee instances that I created in our"
+    },
+    {
+        "start_time": 144.07999999999998,
+        "end_time": 145.76,
+        "text": " previous tutorials."
+    },
+    {
+        "start_time": 145.76,
+        "end_time": 152.6,
+        "text": " Here, I am printing out the classes raise amount as well as both instances raise amounts."
+    },
+    {
+        "start_time": 152.6,
+        "end_time": 158.2,
+        "text": " If I go ahead and run this, then you can see that all of those are equal to 4%."
+    },
+    {
+        "start_time": 158.2,
+        "end_time": 163.16,
+        "text": " The reason all of those are equal to 4% again is because we have this class variable here,"
+    },
+    {
+        "start_time": 163.16,
+        "end_time": 165.72,
+        "text": " raise amount that is set to 4%."
+    },
+    {
+        "start_time": 165.72,
+        "end_time": 169.72,
+        "text": " Now let's say that we wanted to change this to 5%."
+    },
+    {
+        "start_time": 169.72,
+        "end_time": 176.56,
+        "text": " Before I print these out, then I could just set raise amount method that we just created."
+    },
+    {
+        "start_time": 176.56,
+        "end_time": 181.4,
+        "text": " I could do employee dot set raise amount."
+    },
+    {
+        "start_time": 181.4,
+        "end_time": 186.32,
+        "text": " It automatically accepts the class so we don't have to pass that in."
+    },
+    {
+        "start_time": 186.32,
+        "end_time": 188.16,
+        "text": " Now we can just pass in an amount."
+    },
+    {
+        "start_time": 188.16,
+        "end_time": 191.24,
+        "text": " I'm going to go ahead and do 5%."
+    },
+    {
+        "start_time": 191.24,
+        "end_time": 195.68,
+        "text": " If I save that and run it, then you can see that now all of these are equal to 5%."
+    },
+    {
+        "start_time": 196.64000000000001,
+        "end_time": 202.6,
+        "text": " Now the reason all of those are equal to 5% is because we ran this set raise amount method,"
+    },
+    {
+        "start_time": 202.6,
+        "end_time": 207.52,
+        "text": " which is a class method, which means that now we are working with the class instead of"
+    },
+    {
+        "start_time": 207.52,
+        "end_time": 208.72,
+        "text": " the instance."
+    },
+    {
+        "start_time": 208.72,
+        "end_time": 214.4,
+        "text": " We're setting that class variable raise amount equal to the amount that we passed in here,"
+    },
+    {
+        "start_time": 214.4,
+        "end_time": 216.0,
+        "text": " which is 5%."
+    },
+    {
+        "start_time": 216.0,
+        "end_time": 221.96,
+        "text": " Really, us running this set raise amount method here and setting this CLS variable raise"
+    },
+    {
+        "start_time": 222.0,
+        "end_time": 230.48000000000002,
+        "text": " amount to the amount is the same thing as us saying employee dot raise amount equals 5%."
+    },
+    {
+        "start_time": 230.48000000000002,
+        "end_time": 234.76000000000002,
+        "text": " But now we are using this class method to do that instead."
+    },
+    {
+        "start_time": 234.76000000000002,
+        "end_time": 239.12,
+        "text": " Now you can run class methods from instances as well, but that doesn't really make a lot"
+    },
+    {
+        "start_time": 239.12,
+        "end_time": 242.08,
+        "text": " of sense and I don't ever see people doing it."
+    },
+    {
+        "start_time": 242.08,
+        "end_time": 248.0,
+        "text": " But to show you what that would look like, I can also grab this instance here and I can"
+    },
+    {
+        "start_time": 248.0,
+        "end_time": 251.56,
+        "text": " run that class method from the instance."
+    },
+    {
+        "start_time": 251.56,
+        "end_time": 257.16,
+        "text": " And if I run that, you can see that running that class method from the instance still changes"
+    },
+    {
+        "start_time": 257.16,
+        "end_time": 264.36,
+        "text": " that class variable and sets all of the class variable and both instance amounts to that"
+    },
+    {
+        "start_time": 264.36,
+        "end_time": 266.2,
+        "text": " 5% that we passed in."
+    },
+    {
+        "start_time": 266.2,
+        "end_time": 271.52,
+        "text": " Now you may also hear people say that they use class methods as alternative constructors."
+    },
+    {
+        "start_time": 271.52,
+        "end_time": 273.2,
+        "text": " Now what do they mean by this?"
+    },
+    {
+        "start_time": 273.2,
+        "end_time": 278.08,
+        "text": " So what they mean is that you can use these class methods in order to provide multiple"
+    },
+    {
+        "start_time": 278.08,
+        "end_time": 280.84000000000003,
+        "text": " ways of creating our objects."
+    },
+    {
+        "start_time": 280.84,
+        "end_time": 285.67999999999995,
+        "text": " So let's say that for example, we had someone who was using our employee class and they"
+    },
+    {
+        "start_time": 285.67999999999995,
+        "end_time": 291.35999999999996,
+        "text": " said, hey, I have these specific use cases where I'm getting employee information in the"
+    },
+    {
+        "start_time": 291.35999999999996,
+        "end_time": 296.76,
+        "text": " form of a string that is separated by hyphens and I'm constantly needing to parse the"
+    },
+    {
+        "start_time": 296.76,
+        "end_time": 300.08,
+        "text": " string before I create new employees."
+    },
+    {
+        "start_time": 300.08,
+        "end_time": 305.67999999999995,
+        "text": " So is there a way to just pass in a string and create an employee from that?"
+    },
+    {
+        "start_time": 305.68,
+        "end_time": 311.44,
+        "text": " So let's go ahead, I have an example down here to where we can see exactly what this"
+    },
+    {
+        "start_time": 311.44,
+        "end_time": 313.06,
+        "text": " problem would look like."
+    },
+    {
+        "start_time": 313.06,
+        "end_time": 317.66,
+        "text": " So let's say that this is a common use case for how someone is using our class."
+    },
+    {
+        "start_time": 317.66,
+        "end_time": 323.96000000000004,
+        "text": " We have three strings here that are employees separated by hyphens."
+    },
+    {
+        "start_time": 323.96000000000004,
+        "end_time": 328.28000000000003,
+        "text": " So we have the first name, the last name, and the salary and they're all in a string"
+    },
+    {
+        "start_time": 328.28000000000003,
+        "end_time": 330.52,
+        "text": " and they're separated by hyphens."
+    },
+    {
+        "start_time": 330.52,
+        "end_time": 335.26,
+        "text": " Now if I wanted to create a new employee from this string, then what I would have to"
+    },
+    {
+        "start_time": 335.26,
+        "end_time": 341.65999999999997,
+        "text": " first do is I would have to split this string on the hyphen and then we would have our"
+    },
+    {
+        "start_time": 341.65999999999997,
+        "end_time": 344.26,
+        "text": " first name, last name, and our pay."
+    },
+    {
+        "start_time": 344.26,
+        "end_time": 349.98,
+        "text": " And then based on those values, we would be able to create a new employee by passing"
+    },
+    {
+        "start_time": 349.98,
+        "end_time": 354.26,
+        "text": " in those values and that would run our init method."
+    },
+    {
+        "start_time": 354.26,
+        "end_time": 358.42,
+        "text": " So now let me go ahead and save this and run it."
+    },
+    {
+        "start_time": 358.42,
+        "end_time": 360.34,
+        "text": " And you can see that this works."
+    },
+    {
+        "start_time": 360.34,
+        "end_time": 364.58,
+        "text": " We're splitting this string up into a first name, last name, and pay."
+    },
+    {
+        "start_time": 364.58,
+        "end_time": 369.65999999999997,
+        "text": " And then we are creating a new employee just like we did up here out of those values"
+    },
+    {
+        "start_time": 369.65999999999997,
+        "end_time": 371.34,
+        "text": " that we parsed from the string."
+    },
+    {
+        "start_time": 371.34,
+        "end_time": 374.7,
+        "text": " And you can see that it works because we're printing out that new employee's email and"
+    },
+    {
+        "start_time": 374.7,
+        "end_time": 377.65999999999997,
+        "text": " pay and everything is as it should be."
+    },
+    {
+        "start_time": 377.65999999999997,
+        "end_time": 381.5,
+        "text": " But if this is a common use case for how someone is using our class, then we don't want"
+    },
+    {
+        "start_time": 381.5,
+        "end_time": 385.94,
+        "text": " them to have to parse these strings every time that they want to create a new employee."
+    },
+    {
+        "start_time": 385.94,
+        "end_time": 391.34,
+        "text": " So let's just create an alternative constructor that allows them to pass in the string and"
+    },
+    {
+        "start_time": 391.34,
+        "end_time": 393.78,
+        "text": " we can create the employee for them."
+    },
+    {
+        "start_time": 393.78,
+        "end_time": 400.42,
+        "text": " So I'm going to go ahead and come up here and create a new class method."
+    },
+    {
+        "start_time": 400.42,
+        "end_time": 404.3,
+        "text": " And we're going to use this new method as an alternative constructor."
+    },
+    {
+        "start_time": 404.3,
+        "end_time": 408.54,
+        "text": " And usually these start with the from, but that's just a convention also."
+    },
+    {
+        "start_time": 408.54,
+        "end_time": 411.65999999999997,
+        "text": " But I'm going to call this from string."
+    },
+    {
+        "start_time": 411.66,
+        "end_time": 416.70000000000005,
+        "text": " And remember that we automatically accept the class as the first argument there."
+    },
+    {
+        "start_time": 416.70000000000005,
+        "end_time": 421.02000000000004,
+        "text": " And I'm just going to call this second argument employee string."
+    },
+    {
+        "start_time": 421.02000000000004,
+        "end_time": 424.26000000000005,
+        "text": " And now we're just going to go ahead and parse this string for them."
+    },
+    {
+        "start_time": 424.26000000000005,
+        "end_time": 429.42,
+        "text": " So exactly what we did down here, I'm just going to grab this line, first name, last name,"
+    },
+    {
+        "start_time": 429.42,
+        "end_time": 430.74,
+        "text": " and pay."
+    },
+    {
+        "start_time": 430.74,
+        "end_time": 434.78000000000003,
+        "text": " And I'm going to go ahead and put this in our class method."
+    },
+    {
+        "start_time": 434.78000000000003,
+        "end_time": 440.98,
+        "text": " But now instead of working with this specific string, I'm going to split the string that"
+    },
+    {
+        "start_time": 440.98,
+        "end_time": 442.98,
+        "text": " they pass to this method."
+    },
+    {
+        "start_time": 442.98,
+        "end_time": 448.1,
+        "text": " So instead of employee string one, I'm going to use this employee string argument from"
+    },
+    {
+        "start_time": 448.1,
+        "end_time": 449.46000000000004,
+        "text": " this method here."
+    },
+    {
+        "start_time": 449.46000000000004,
+        "end_time": 454.98,
+        "text": " And down here at the bottom, we created our new employee by saying employee and then passing"
+    },
+    {
+        "start_time": 454.98,
+        "end_time": 459.5,
+        "text": " in those variables that we got when we split."
+    },
+    {
+        "start_time": 459.5,
+        "end_time": 463.78000000000003,
+        "text": " But now that we're inside of our class method, we can do the exact same thing."
+    },
+    {
+        "start_time": 463.78000000000003,
+        "end_time": 467.46000000000004,
+        "text": " But now we're going to use our class variable instead of employee because those are the"
+    },
+    {
+        "start_time": 467.46000000000004,
+        "end_time": 468.54,
+        "text": " same thing."
+    },
+    {
+        "start_time": 468.54,
+        "end_time": 473.42,
+        "text": " So I'm going to go ahead and grab this line here and paste it in."
+    },
+    {
+        "start_time": 473.42,
+        "end_time": 478.26000000000005,
+        "text": " But now I'm going to use this class instead of employee since that's basically the same"
+    },
+    {
+        "start_time": 478.26000000000005,
+        "end_time": 479.1,
+        "text": " thing."
+    },
+    {
+        "start_time": 479.1,
+        "end_time": 483.02000000000004,
+        "text": " So this line is going to create that new employee."
+    },
+    {
+        "start_time": 483.02000000000004,
+        "end_time": 488.38,
+        "text": " And now that we've created that new employee, we also need to return it so that they can"
+    },
+    {
+        "start_time": 488.38,
+        "end_time": 491.78000000000003,
+        "text": " receive that employee object when this method is called."
+    },
+    {
+        "start_time": 491.78000000000003,
+        "end_time": 495.38,
+        "text": " So I'm just going to return that new employee object."
+    },
+    {
+        "start_time": 495.38,
+        "end_time": 496.38,
+        "text": " Okay."
+    },
+    {
+        "start_time": 496.38,
+        "end_time": 498.1,
+        "text": " So now our alternative constructor is done."
+    },
+    {
+        "start_time": 498.18,
+        "end_time": 501.42,
+        "text": " So now I can delete this line here."
+    },
+    {
+        "start_time": 501.42,
+        "end_time": 507.62,
+        "text": " And now instead of someone needing to parse the string themselves, we've provided them"
+    },
+    {
+        "start_time": 507.62,
+        "end_time": 512.1800000000001,
+        "text": " with this from string method that they can call."
+    },
+    {
+        "start_time": 512.1800000000001,
+        "end_time": 517.3000000000001,
+        "text": " And you see here that they are just passing in this employee string one and it comes"
+    },
+    {
+        "start_time": 517.3000000000001,
+        "end_time": 523.26,
+        "text": " in here and it splits that string on the hyphen and then creates a new employee object"
+    },
+    {
+        "start_time": 523.26,
+        "end_time": 525.86,
+        "text": " and then returns that employee object."
+    },
+    {
+        "start_time": 525.86,
+        "end_time": 531.46,
+        "text": " So now if I save this and run it, you can see that we got the exact same values."
+    },
+    {
+        "start_time": 531.46,
+        "end_time": 535.22,
+        "text": " So now they have no need to parse these strings anymore."
+    },
+    {
+        "start_time": 535.22,
+        "end_time": 540.9,
+        "text": " We've provided them with a from string alternative constructor and now they can just pass in"
+    },
+    {
+        "start_time": 540.9,
+        "end_time": 543.94,
+        "text": " those strings and get their new employee objects."
+    },
+    {
+        "start_time": 543.94,
+        "end_time": 548.62,
+        "text": " So when people say that they use class methods as alternative constructors, then this is"
+    },
+    {
+        "start_time": 548.62,
+        "end_time": 549.7,
+        "text": " what they mean."
+    },
+    {
+        "start_time": 549.7,
+        "end_time": 554.74,
+        "text": " Now if you want to see a real world example of this, then I have the date time module"
+    },
+    {
+        "start_time": 554.74,
+        "end_time": 559.1800000000001,
+        "text": " pulled up here and there are several ways that we can create new date times."
+    },
+    {
+        "start_time": 559.1800000000001,
+        "end_time": 564.26,
+        "text": " And if you search for class method within the date time module, then you can see an example"
+    },
+    {
+        "start_time": 564.26,
+        "end_time": 565.34,
+        "text": " of some of these."
+    },
+    {
+        "start_time": 565.34,
+        "end_time": 571.78,
+        "text": " So the default way of creating a date time object is to say something like date time and then"
+    },
+    {
+        "start_time": 571.78,
+        "end_time": 574.34,
+        "text": " pass in the year, month and date."
+    },
+    {
+        "start_time": 574.34,
+        "end_time": 579.22,
+        "text": " But if we look here at these class methods, which are alternative constructors, then what"
+    },
+    {
+        "start_time": 579.22,
+        "end_time": 585.82,
+        "text": " they do is they have this from time stamp and you can use the current time, which is"
+    },
+    {
+        "start_time": 585.82,
+        "end_time": 586.9,
+        "text": " today."
+    },
+    {
+        "start_time": 586.9,
+        "end_time": 589.34,
+        "text": " And they have a couple of other examples here as well."
+    },
+    {
+        "start_time": 589.34,
+        "end_time": 594.0600000000001,
+        "text": " And you can see that they're basically doing the same thing that we just did in our example."
+    },
+    {
+        "start_time": 594.0600000000001,
+        "end_time": 599.38,
+        "text": " So you can see that they are accepting the class and a time stamp with this from time stamp"
+    },
+    {
+        "start_time": 599.38,
+        "end_time": 600.82,
+        "text": " constructor."
+    },
+    {
+        "start_time": 600.82,
+        "end_time": 605.78,
+        "text": " And then they are parsing out some dates and then they're creating that new date time"
+    },
+    {
+        "start_time": 605.78,
+        "end_time": 607.82,
+        "text": " object and returning that."
+    },
+    {
+        "start_time": 607.82,
+        "end_time": 611.4200000000001,
+        "text": " So it's a new way of creating date time objects."
+    },
+    {
+        "start_time": 611.4200000000001,
+        "end_time": 615.5400000000001,
+        "text": " So that is very similar to the example that we just wrote on our own."
+    },
+    {
+        "start_time": 615.5400000000001,
+        "end_time": 619.0200000000001,
+        "text": " So now if you ever see something like this in code, then you'll know what's going on."
+    },
+    {
+        "start_time": 619.0200000000001,
+        "end_time": 623.74,
+        "text": " Okay, so now that we look at class methods, now let's talk about static methods."
+    },
+    {
+        "start_time": 623.74,
+        "end_time": 627.4200000000001,
+        "text": " Now a lot of people gets class methods and static methods confused."
+    },
+    {
+        "start_time": 627.4200000000001,
+        "end_time": 633.5,
+        "text": " Now when working with classes, regular methods automatically pass the instance as the first argument"
+    },
+    {
+        "start_time": 633.5,
+        "end_time": 640.74,
+        "text": " and we called that self and class methods automatically pass the class as the first argument."
+    },
+    {
+        "start_time": 640.74,
+        "end_time": 646.66,
+        "text": " And we called that CLS and static methods don't pass anything automatically."
+    },
+    {
+        "start_time": 646.66,
+        "end_time": 649.54,
+        "text": " They don't pass the instance or the class."
+    },
+    {
+        "start_time": 649.54,
+        "end_time": 655.34,
+        "text": " So really they behave just like regular functions except we include them in our classes because"
+    },
+    {
+        "start_time": 655.34,
+        "end_time": 658.42,
+        "text": " they have some logical connection with the class."
+    },
+    {
+        "start_time": 658.42,
+        "end_time": 662.5,
+        "text": " So let's go ahead and take a look at an example so that we know what we mean here."
+    },
+    {
+        "start_time": 662.5,
+        "end_time": 667.42,
+        "text": " So I'm going to go ahead and delete these lines here."
+    },
+    {
+        "start_time": 667.42,
+        "end_time": 672.9,
+        "text": " So let's say that we wanted a simple function that would take in a date and return whether"
+    },
+    {
+        "start_time": 672.9,
+        "end_time": 675.34,
+        "text": " or not that was a work day."
+    },
+    {
+        "start_time": 675.34,
+        "end_time": 682.1,
+        "text": " So that has a logical connection to our employee class, but it doesn't actually depend on any"
+    },
+    {
+        "start_time": 682.1,
+        "end_time": 684.9,
+        "text": " specific instance or class variable."
+    },
+    {
+        "start_time": 684.9,
+        "end_time": 688.5,
+        "text": " So instead I'm going to make this a static method."
+    },
+    {
+        "start_time": 688.5,
+        "end_time": 693.02,
+        "text": " So to create a static method, it's just as easy as a class method."
+    },
+    {
+        "start_time": 693.02,
+        "end_time": 695.14,
+        "text": " And we're also going to use a decorator."
+    },
+    {
+        "start_time": 695.14,
+        "end_time": 697.58,
+        "text": " That decorator is going to be static method."
+    },
+    {
+        "start_time": 697.58,
+        "end_time": 702.5,
+        "text": " So I'm going to call this method is work day."
+    },
+    {
+        "start_time": 702.5,
+        "end_time": 707.5,
+        "text": " Now remember static methods don't take the instance or the class as the first argument."
+    },
+    {
+        "start_time": 707.5,
+        "end_time": 710.82,
+        "text": " So we can just pass in the arguments that we want to work with."
+    },
+    {
+        "start_time": 710.82,
+        "end_time": 717.14,
+        "text": " And I'm going to take in a day here and return whether or not that is a work day."
+    },
+    {
+        "start_time": 717.14,
+        "end_time": 721.14,
+        "text": " So to make this a simple example, I'm not going to do anything too complicated."
+    },
+    {
+        "start_time": 721.14,
+        "end_time": 725.18,
+        "text": " I'm just going to return whether or not our day falls on a weekday."
+    },
+    {
+        "start_time": 725.18,
+        "end_time": 730.98,
+        "text": " So in Python, dates have these weekday methods where Monday is equal to zero and Sunday is"
+    },
+    {
+        "start_time": 730.98,
+        "end_time": 734.66,
+        "text": " equal to six and all the other days in between."
+    },
+    {
+        "start_time": 734.66,
+        "end_time": 742.06,
+        "text": " So if I wanted to return whether this is a weekday, then I could just say day dot weekday."
+    },
+    {
+        "start_time": 742.06,
+        "end_time": 748.5799999999999,
+        "text": " If that is equal to five, which is a Saturday, and I'm going to go ahead and just copy"
+    },
+    {
+        "start_time": 748.5799999999999,
+        "end_time": 755.38,
+        "text": " this line here and say, or if that day is equal to six, which is a Sunday, then I'm going"
+    },
+    {
+        "start_time": 755.38,
+        "end_time": 758.14,
+        "text": " to return false."
+    },
+    {
+        "start_time": 758.14,
+        "end_time": 761.3,
+        "text": " And if it doesn't hit that conditional, then it means that it's a weekday."
+    },
+    {
+        "start_time": 761.3,
+        "end_time": 764.06,
+        "text": " So I'm just going to return true."
+    },
+    {
+        "start_time": 764.06,
+        "end_time": 769.0999999999999,
+        "text": " Now sometimes people write regular methods or class methods that actually should be static"
+    },
+    {
+        "start_time": 769.1,
+        "end_time": 770.1,
+        "text": " methods."
+    },
+    {
+        "start_time": 770.1,
+        "end_time": 775.82,
+        "text": " And usually a giveaway that a method should be a static method is if you don't access"
+    },
+    {
+        "start_time": 775.82,
+        "end_time": 779.94,
+        "text": " the instance or the class anywhere within the function."
+    },
+    {
+        "start_time": 779.94,
+        "end_time": 783.1800000000001,
+        "text": " So say that I had this class method up here."
+    },
+    {
+        "start_time": 783.1800000000001,
+        "end_time": 786.62,
+        "text": " You can see that I'm using that class variable there."
+    },
+    {
+        "start_time": 786.62,
+        "end_time": 791.66,
+        "text": " But if I wasn't using it anywhere within that method, then it probably doesn't need to"
+    },
+    {
+        "start_time": 791.66,
+        "end_time": 795.02,
+        "text": " be a class method and the same with regular methods."
+    },
+    {
+        "start_time": 795.02,
+        "end_time": 799.26,
+        "text": " If you're not using that self variable, then it's probably you probably want to check"
+    },
+    {
+        "start_time": 799.26,
+        "end_time": 803.38,
+        "text": " and see if that would be appropriate to use a static method in that place."
+    },
+    {
+        "start_time": 803.38,
+        "end_time": 807.26,
+        "text": " Okay, so now let's go down here and see if our static method is working."
+    },
+    {
+        "start_time": 807.26,
+        "end_time": 812.1,
+        "text": " So I'm just going to go ahead and uncomment out these couple of lines here."
+    },
+    {
+        "start_time": 812.1,
+        "end_time": 817.18,
+        "text": " And all I'm doing here is I'm importing the date time module and then I'm creating a new"
+    },
+    {
+        "start_time": 817.18,
+        "end_time": 818.18,
+        "text": " date."
+    },
+    {
+        "start_time": 818.18,
+        "end_time": 823.54,
+        "text": " And if I wanted to use our new static method here, that checks whether this date is a weekday,"
+    },
+    {
+        "start_time": 823.54,
+        "end_time": 830.78,
+        "text": " and I can just print out the employee dot is workday and pass in that date."
+    },
+    {
+        "start_time": 830.78,
+        "end_time": 836.3,
+        "text": " So if I run that, oh, and I got an error there because whenever I copy and pasted, I forgot"
+    },
+    {
+        "start_time": 836.3,
+        "end_time": 842.2199999999999,
+        "text": " to take out this second if I really want that to say if the weekday is equal to five"
+    },
+    {
+        "start_time": 842.2199999999999,
+        "end_time": 844.42,
+        "text": " or the weekday is equal to six."
+    },
+    {
+        "start_time": 844.42,
+        "end_time": 848.98,
+        "text": " So now if I save that and run it, then you can see that this day that I passed in is"
+    },
+    {
+        "start_time": 848.98,
+        "end_time": 852.26,
+        "text": " false because that's actually a Sunday."
+    },
+    {
+        "start_time": 852.26,
+        "end_time": 858.26,
+        "text": " Now if I replace this with the 11th and run that, now you can see that it's a Monday."
+    },
+    {
+        "start_time": 858.26,
+        "end_time": 861.18,
+        "text": " So you can see that is workday returns true."
+    },
+    {
+        "start_time": 861.18,
+        "end_time": 864.46,
+        "text": " Okay, so I think that is going to do it for this video."
+    },
+    {
+        "start_time": 864.46,
+        "end_time": 869.02,
+        "text": " In this video, we learned the difference between regular instance methods, class methods"
+    },
+    {
+        "start_time": 869.02,
+        "end_time": 874.74,
+        "text": " which can also be used as alternative constructors and static methods which don't operate on the"
+    },
+    {
+        "start_time": 874.74,
+        "end_time": 876.46,
+        "text": " instance or the class."
+    },
+    {
+        "start_time": 876.46,
+        "end_time": 878.74,
+        "text": " So I hope all of that made sense to everyone."
+    },
+    {
+        "start_time": 878.74,
+        "end_time": 882.38,
+        "text": " But if you do have any questions about anything that we covered, then feel free to ask in"
+    },
+    {
+        "start_time": 882.38,
+        "end_time": 885.22,
+        "text": " the comment section below and I'll do my best to answer those."
+    },
+    {
+        "start_time": 885.22,
+        "end_time": 889.7,
+        "text": " In the next tutorial, we'll start looking at inheritance and how we can make subclasses."
+    },
+    {
+        "start_time": 889.7,
+        "end_time": 893.02,
+        "text": " Now, if you enjoy these tutorials and would like to support them, then there are several"
+    },
+    {
+        "start_time": 893.02,
+        "end_time": 894.02,
+        "text": " ways you can do that."
+    },
+    {
+        "start_time": 894.02,
+        "end_time": 897.46,
+        "text": " The easiest way is to simply like the video and give it a thumbs up."
+    },
+    {
+        "start_time": 897.46,
+        "end_time": 900.54,
+        "text": " And also it's a huge help to share these videos with anyone who you think would find them"
+    },
+    {
+        "start_time": 900.54,
+        "end_time": 901.54,
+        "text": " useful."
+    },
+    {
+        "start_time": 901.54,
+        "end_time": 904.62,
+        "text": " And if you have the means, then you can contribute through Patreon and there's a link"
+    },
+    {
+        "start_time": 904.62,
+        "end_time": 907.1,
+        "text": " to that page in the description section below."
+    },
+    {
+        "start_time": 907.1,
+        "end_time": 909.4200000000001,
+        "text": " Be sure to subscribe for future videos and thank you all for watching."
+    }
+]
